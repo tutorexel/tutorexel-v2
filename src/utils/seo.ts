@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { getPageAvailability, isPathMarketUnique, INDEX_YEAR_8_10, HREFLANG_MODE, type RegionCode } from "@/data/page-availability";
 import { getPageMetadataItem } from "@/data/page-metadata";
+import { SHEET_META } from "@/data/seo-sheet-meta";
+import { normalizeCleanPath } from "@/data/page-availability";
 import { isIndiaLive, isRegionPublic } from "@/data/regions";
 
 export type Region = "au" | "us" | "ca" | "nz" | "in";
@@ -266,8 +268,10 @@ export function buildMetadata({
   customAvailableRegions,
 }: BuildMetadataOptions): Metadata {
   const metaItem = getPageMetadataItem(path, region);
-  const finalTitle = fitTitle(title || metaItem?.title || "TutorExel");
-  const finalDescription = fitDescription(description || metaItem?.description || "");
+  // Approved titles and descriptions from the SEO sheet take priority for the pages it covers.
+  const sheetItem = SHEET_META[region]?.[normalizeCleanPath(path)];
+  const finalTitle = fitTitle(sheetItem?.title || title || metaItem?.title || "TutorExel");
+  const finalDescription = fitDescription(sheetItem?.description || description || metaItem?.description || "");
   const alternates = getRegionalAlternates(path, region, customAvailableRegions);
   const locale = REGION_LOCALE_MAP[region];
   const url = alternates.canonical;
