@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./brampton.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Brampton, ON | TutorExel",
-  description:
-    "Online tutoring in Brampton, ON. Live math, English and science for Grades 2 to 10 with provincial test prep. Small groups or 1-on-1. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/ca/online-tutoring/brampton" },
-};
+  description: "Online tutoring in Brampton, ON. Live math, English and science for Grades 2 to 10 with provincial test prep. Small groups or 1-on-1. Book a free assessment.",
+  path: "/online-tutoring/brampton",
+  region: "ca",
+});
 
 const jsonLd = [
   {

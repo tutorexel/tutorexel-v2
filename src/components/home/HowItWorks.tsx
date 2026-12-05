@@ -1,8 +1,4 @@
-'use client';
-
 import Image from 'next/image';
-import { usePathname } from 'next/navigation';
-import { getCurrentRegion } from '@/utils/regionalLinks';
 import { type RegionCode } from '@/data/regions';
 import { AU_HOME_COPY } from '@/data/copy/au-home';
 import { CA_HOME_COPY } from '@/data/copy/ca-home';
@@ -42,9 +38,10 @@ const defaultSteps = [
   },
 ];
 
-export default function HowItWorks({ region }: HowItWorksProps = {}) {
-  const pathname = usePathname() || '';
-  const currentRegion = region || getCurrentRegion(pathname);
+// Server component: the page passes its region, so only that region's copy is rendered
+// and none of it ships to the browser as JavaScript.
+export default function HowItWorks({ region = 'au' }: HowItWorksProps = {}) {
+  const currentRegion = region;
   const isAu = currentRegion === 'au';
   const isCa = currentRegion === 'ca';
   const isNz = currentRegion === 'nz';

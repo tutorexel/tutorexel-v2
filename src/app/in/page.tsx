@@ -30,7 +30,7 @@ export default function HomePage() {
       {/* <Testimonials region="in" /> */}
       <Pricing region="in" />
       <FAQ region="in" />
-      <CTA region="in" />
+      <CTA region="in" isHome />
     </>
   );
 }

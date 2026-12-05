@@ -2,6 +2,7 @@ import { buildMetadata } from "@/utils/seo";
 
 export const metadata = buildMetadata({
   path: "/free-trial-booking",
+  noindex: true,
   region: "au",
 });
 

@@ -5,7 +5,7 @@
 
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { PAGE_AVAILABILITY, type RegionCode } from "@/data/page-availability";
+import { PAGE_AVAILABILITY, getNearestAvailablePath, type RegionCode } from "@/data/page-availability";
 
 // ─── Blog redirect map ───────────────────────────────────────────────────────
 const oldIdToSlug: Record<string, string> = {
@@ -34,8 +34,22 @@ const oldIdToSlug: Record<string, string> = {
 };
 
 // ─── Middleware ──────────────────────────────────────────────────────────────
+const CANONICAL_HOST = "www.tutorexel.com";
+
 export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
+
+  // One canonical origin: send the bare tutorexel.com domain to https://www.tutorexel.com in a
+  // single 301. Only that exact host matches, so localhost, previews and www are untouched.
+  // (http -> https is left to nginx, which knows the real scheme.)
+  const host = (request.headers.get("x-forwarded-host") || request.headers.get("host") || "")
+    .split(",")[0]
+    .trim()
+    .toLowerCase()
+    .replace(/:\d+$/, "");
+  if (host === "tutorexel.com") {
+    return NextResponse.redirect(`https://${CANONICAL_HOST}${pathname}${search}`, 301);
+  }
   const isPreview =
     process.env.IS_PREVIEW === "true" || process.env.VERCEL_ENV === "preview";
 
@@ -61,6 +75,19 @@ export function middleware(request: NextRequest) {
   }
 
   const cleanPath = pathname.length > 1 && pathname.endsWith("/") ? pathname.slice(0, -1) : pathname;
+
+  // Page URLs are all lowercase: /About or /Exam-Prep/NAPLAN/ get one 301 to the lowercase,
+  // no-trailing-slash URL so mixed-case links don't create duplicate pages. Files (anything
+  // with an extension, e.g. /images/footer/YouTube.webp) and internal paths keep their case.
+  if (
+    /[A-Z]/.test(cleanPath) &&
+    !/\.[a-zA-Z0-9]+$/.test(cleanPath) &&
+    !cleanPath.startsWith("/_next") &&
+    !cleanPath.startsWith("/api") &&
+    !cleanPath.startsWith("/admin")
+  ) {
+    return NextResponse.redirect(new URL(cleanPath.toLowerCase() + search, request.url), 301);
+  }
 
   // 1. Specific 301 redirects
 
@@ -143,7 +170,9 @@ export function middleware(request: NextRequest) {
   if (pathname.length > 1 && pathname.endsWith("/")) {
     response = NextResponse.redirect(new URL(cleanPath + search, request.url), 308);
   } else {
-    // Check if region-prefixed URL is not registered for that region (307 redirect to region homepage)
+    // A region-prefixed URL for a page that region doesn't have (e.g. /us/exam-prep/naplan)
+    // gets a 301 to the closest page it does have (/us/exam-prep), not the homepage, which
+    // search engines treat as a soft 404.
     const regionMatch = pathname.match(/^\/(us|ca|nz|in)(\/.*)?$/i);
     if (regionMatch) {
       const region = regionMatch[1].toLowerCase() as RegionCode;
@@ -161,7 +190,9 @@ export function middleware(request: NextRequest) {
       ) {
         const entry = PAGE_AVAILABILITY.find((p) => p.path === clean);
         if (entry && !entry.regions.includes(region)) {
-          response = NextResponse.redirect(new URL(`/${region}` + search, request.url), 307);
+          const nearest = getNearestAvailablePath(clean, region);
+          const target = nearest === "/" ? `/${region}` : `/${region}${nearest}`;
+          response = NextResponse.redirect(new URL(target + search, request.url), 301);
         }
       }
     }

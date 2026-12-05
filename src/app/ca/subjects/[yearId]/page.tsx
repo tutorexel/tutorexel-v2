@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import { notFound } from "next/navigation";
 import CaGradeLandingView from "@/components/subjects/CaGradeLandingView";
 import { CA_GRADE_PAGES_DATA } from "@/data/ca-grade-pages";
@@ -21,13 +22,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {};
   }
 
-  return {
+  return buildMetadata({
     title: gradeData.meta.title,
     description: gradeData.meta.description,
-    alternates: {
-      canonical: gradeData.meta.canonical,
-    },
-  };
+    path: `/subjects/${yearId}`,
+    region: "ca",
+  });
 }
 
 export default async function CaGradeLandingPage({ params }: Props) {

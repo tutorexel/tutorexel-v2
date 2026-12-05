@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Image from "next/image";
 import CTA from "@/components/home/CTA";
 import "@/app/subscription/subscription.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Self Learning eBooks and Worksheets | TutorExel USA",
-  description:
-    "Standards-aligned eBooks, worksheets and state-test-style mock tests for Grades 2 to 10 Math and English. Self-study from TutorExel. Coming soon.",
-  alternates: { canonical: "https://www.tutorexel.com/us/subscription" },
-};
+  description: "Standards-aligned eBooks, worksheets and state-test-style mock tests for Grades 2 to 10 Math and English. Self-study from TutorExel. Coming soon.",
+  path: "/subscription",
+  region: "us",
+});
 
 const resources = [
   {

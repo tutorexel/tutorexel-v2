@@ -179,10 +179,10 @@ export const US_HOME_COPY = {
     line1: "Save 10%. Enroll today!",
     line2: "Pay monthly in USD. No lock-in. Cancel anytime.",
     countryTabs: [
-      { label: "USA", href: "/us/pricing", code: "us", flag: "https://flagcdn.com/80x60/us.png", active: true },
-      { label: "Australia", href: "/pricing", code: "au", flag: "https://flagcdn.com/80x60/au.png" },
-      { label: "Canada", href: "/ca/pricing", code: "ca", flag: "https://flagcdn.com/80x60/ca.png" },
-      { label: "New Zealand", href: "/nz/pricing", code: "nz", flag: "https://flagcdn.com/80x60/nz.png" },
+      { label: "USA", href: "/us/pricing", code: "us", flag: "/images/flags/us.png", active: true },
+      { label: "Australia", href: "/pricing", code: "au", flag: "/images/flags/au.png" },
+      { label: "Canada", href: "/ca/pricing", code: "ca", flag: "/images/flags/ca.png" },
+      { label: "New Zealand", href: "/nz/pricing", code: "nz", flag: "/images/flags/nz.png" },
     ],
     plans: [
       {

@@ -1,32 +1,14 @@
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import NaplanMockTestView from "@/components/mock-test/NaplanMockTestView";
 import "./mock-test.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Free NAPLAN Mock Tests for Years 3, 5, 7 and 9 | TutorExel",
-  description:
-    "Practise free NAPLAN mock tests for Years 3, 5, 7 and 9. Review sample questions in Numeracy, Reading, Conventions and Writing with answers and explanations.",
-  alternates: {
-    canonical: "https://www.tutorexel.com/mock-test/naplan",
-  },
-  openGraph: {
-    title: "Free NAPLAN Mock Tests for Years 3, 5, 7 and 9 | TutorExel",
-    description:
-      "Practise free NAPLAN mock tests for Years 3, 5, 7 and 9. Review sample questions in Numeracy, Reading, Conventions and Writing with answers and explanations.",
-    url: "https://www.tutorexel.com/mock-test/naplan",
-    siteName: "TutorExel",
-    images: [
-      {
-        url: "https://www.tutorexel.com/images/og-hero.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Free NAPLAN Mock Tests - TutorExel",
-      },
-    ],
-    locale: "en_AU",
-    type: "website",
-  },
-};
+  description: "Practise free NAPLAN mock tests for Years 3, 5, 7 and 9. Review sample questions in Numeracy, Reading, Conventions and Writing with answers and explanations.",
+  path: "/mock-test/naplan",
+  region: "au",
+});
 
 const jsonLd = [
   {

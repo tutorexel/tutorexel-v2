@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./adelaide.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Adelaide | Maths, English & Science | TutorExel",
-  description:
-    "Live online tutoring for Adelaide students in Years 2 to 10. Maths, English and science aligned to the Australian Curriculum (SA), plus NAPLAN, ICAS and Scholarship Tests prep. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/online-tutoring/adelaide" },
-};
+  description: "Live online tutoring for Adelaide students in Years 2 to 10. Maths, English and science aligned to the Australian Curriculum (SA), plus NAPLAN, ICAS and Scholarship Tests prep. Book a free assessment.",
+  path: "/online-tutoring/adelaide",
+  region: "au",
+});
 
 const jsonLd = [
   {

@@ -22,7 +22,7 @@ export default function Home() {
       <Testimonials region="us" />
       <Pricing region="us" />
       <FAQ region="us" />
-      <CTA region="us" />
+      <CTA region="us" isHome />
     </>
   );
 }

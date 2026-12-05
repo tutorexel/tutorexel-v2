@@ -89,11 +89,11 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     },
     "ca": {
       "title": "Contact TutorExel | Online Tutoring Canada | Free Trial",
-      "description": "Questions about online tutoring for your child in Grades 2 to 10? Contact TutorExel by form, email or WhatsApp and book a free trial class. We reply in 2 hours."
+      "description": "Questions about online tutoring for your child in Grades 2 to 10 in Canada? Contact TutorExel by form, email or WhatsApp and book a free trial class today."
     },
     "nz": {
       "title": "Contact TutorExel | Online Tutoring New Zealand | Free Trial",
-      "description": "Questions about online tutoring for your child in Years 2 to 10? Contact TutorExel by form, email or WhatsApp and book a free trial class. We reply in 2 hours."
+      "description": "Questions about online tutoring for your child in Years 2 to 10 in New Zealand? Contact TutorExel by form, email or WhatsApp and book a free trial class."
     },
     "in": {
       "title": "Contact TutorExel India | Support, Enquiries & WhatsApp",
@@ -320,20 +320,20 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
   },
   "/privacy": {
     "au": {
-      "title": "Privacy Policy | How TutorExel Protects Your Data",
-      "description": "How TutorExel collects, uses, stores and protects personal information of students, parents and guardians in Australia, the USA, Canada and New Zealand."
+      "title": "Privacy Policy Australia | TutorExel",
+      "description": "How TutorExel collects, uses and protects personal information of Australian students and parents under the Privacy Act 1988 and Australian Privacy Principles."
     },
     "us": {
-      "title": "Privacy Policy | How TutorExel Protects Your Data",
-      "description": "How TutorExel collects, uses, stores and protects personal information of students, parents and guardians in Australia, the USA, Canada and New Zealand."
+      "title": "Privacy Policy USA | TutorExel",
+      "description": "How TutorExel collects, uses, stores and protects the personal information of students, parents and guardians who use our online tutoring in the United States."
     },
     "ca": {
-      "title": "Privacy Policy | How TutorExel Protects Your Data",
-      "description": "How TutorExel collects, uses, stores and protects personal information of students, parents and guardians in Australia, the USA, Canada and New Zealand."
+      "title": "Privacy Policy Canada | TutorExel",
+      "description": "How TutorExel collects, uses and protects the personal information of Canadian students, parents and guardians, in line with PIPEDA and our privacy practices."
     },
     "nz": {
-      "title": "Privacy Policy | How TutorExel Protects Your Data",
-      "description": "How TutorExel collects, uses, stores and protects personal information of students, parents and guardians in Australia, the USA, Canada and New Zealand."
+      "title": "Privacy Policy New Zealand | TutorExel",
+      "description": "How TutorExel collects, uses and protects the personal information of New Zealand students and parents under the Privacy Act 2020 and its privacy principles."
     },
     "in": {
       "title": "Privacy Policy India | TutorExel Student Data Protection",
@@ -342,20 +342,20 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
   },
   "/terms": {
     "au": {
-      "title": "Terms & Conditions | TutorExel Online Tutoring",
-      "description": "Read the terms for using TutorExel online tutoring and music lessons in Australia, the USA, Canada and New Zealand, including payments and cancellations."
+      "title": "Terms and Conditions Australia | TutorExel",
+      "description": "The terms for using TutorExel online tutoring and music lessons in Australia, covering enrolment, monthly payments, cancellations and your consumer guarantees."
     },
     "us": {
-      "title": "Terms & Conditions | TutorExel Online Tutoring",
-      "description": "Read the terms for using TutorExel online tutoring and music lessons in Australia, the USA, Canada and New Zealand, including payments and cancellations."
+      "title": "Terms and Conditions USA | TutorExel",
+      "description": "The terms for using TutorExel online tutoring and music lessons in the United States, covering enrollment, monthly payments in USD and cancellations."
     },
     "ca": {
-      "title": "Terms & Conditions | TutorExel Online Tutoring",
-      "description": "Read the terms for using TutorExel online tutoring and music lessons in Australia, the USA, Canada and New Zealand, including payments and cancellations."
+      "title": "Terms and Conditions Canada | TutorExel",
+      "description": "The terms for using TutorExel online tutoring and music lessons in Canada, covering enrollment, monthly payments in CAD, class scheduling and cancellations."
     },
     "nz": {
-      "title": "Terms & Conditions | TutorExel Online Tutoring",
-      "description": "Read the terms for using TutorExel online tutoring and music lessons in Australia, the USA, Canada and New Zealand, including payments and cancellations."
+      "title": "Terms and Conditions New Zealand | TutorExel",
+      "description": "The terms for using TutorExel online tutoring and music lessons in New Zealand, covering enrolment, monthly payments in NZD, cancellations and consumer rights."
     },
     "in": {
       "title": "Terms and Conditions India | TutorExel Online Tutoring",
@@ -364,20 +364,20 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
   },
   "/refund": {
     "au": {
-      "title": "Refund & Cancellation Policy | TutorExel",
-      "description": "How cancellations, rescheduling and refunds work at TutorExel online tutoring, with clear rules for monthly plans, music lessons and exam preparation programmes."
+      "title": "Refund and Cancellation Policy Australia | TutorExel",
+      "description": "How cancellations, rescheduling and refunds work for TutorExel monthly plans, music lessons and exam preparation in Australia, with all payments made in AUD."
     },
     "us": {
-      "title": "Refund & Cancellation Policy | TutorExel",
-      "description": "How cancellations, rescheduling and refunds work at TutorExel online tutoring, with clear rules for monthly plans, music lessons and exam preparation programmes."
+      "title": "Refund and Cancellation Policy USA | TutorExel",
+      "description": "How cancellations, rescheduling and refunds work for TutorExel monthly plans, music lessons and test prep in the United States, with all payments made in USD."
     },
     "ca": {
-      "title": "Refund & Cancellation Policy | TutorExel",
-      "description": "How cancellations, rescheduling and refunds work at TutorExel online tutoring, with clear rules for monthly plans, music lessons and exam preparation programmes."
+      "title": "Refund and Cancellation Policy Canada | TutorExel",
+      "description": "How cancellations, rescheduling and refunds work for TutorExel monthly plans, music lessons and test prep in Canada, with all payments made in Canadian dollars."
     },
     "nz": {
-      "title": "Refund & Cancellation Policy | TutorExel",
-      "description": "How cancellations, rescheduling and refunds work at TutorExel online tutoring, with clear rules for monthly plans, music lessons and exam preparation programmes."
+      "title": "Refund and Cancellation Policy NZ | TutorExel",
+      "description": "How cancellations, rescheduling and refunds work for TutorExel monthly plans, music lessons and exam preparation in New Zealand, with payments made in NZD."
     },
     "in": {
       "title": "Refund and Cancellation Policy India | TutorExel Tuition",
@@ -593,14 +593,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 2 English Tutoring Online Australia | TutorExel",
       "description": "Live online Year 2 English tutoring aligned to the Australian Curriculum. Phonics, reading and writing in 40 sessions, ready for Year 3 NAPLAN. Book a trial."
     },
-    "us": {
-      "title": "2nd Grade English Tutoring in the USA | TutorExel",
-      "description": "Live online 2nd grade English tutoring aligned to Common Core ELA. Phonics, fluent reading and early writing in 40 sessions. Book a free trial class today."
-    },
-    "ca": {
-      "title": "Grade 2 English Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 2 English tutoring matched to your province's curriculum. Phonics, reading, writing and spelling in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 2 English Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 2 English tutoring aligned to the New Zealand Curriculum. Phonics, reading and writing in 40 sessions. Book your free trial class today."
@@ -610,14 +602,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     "au": {
       "title": "Year 2 Maths Tutoring Online Australia | TutorExel",
       "description": "Live online Year 2 maths tutoring aligned to the Australian Curriculum. 40 sessions, one on one or small groups, term mock tests. Book a free trial class."
-    },
-    "us": {
-      "title": "2nd Grade Math Tutoring in the USA | TutorExel",
-      "description": "Live online 2nd grade math tutoring aligned to Common Core. 40 sessions, 1-on-1 or small groups, quarterly mock tests. Book your free trial class today."
-    },
-    "ca": {
-      "title": "Grade 2 Math Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 2 math tutoring matched to your province's curriculum. 40 sessions, one on one or small groups, termly mock tests. Book a free trial."
     },
     "nz": {
       "title": "Year 2 Maths Tutoring in New Zealand | TutorExel",
@@ -629,14 +613,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 2 Science Tutoring Online Australia | TutorExel",
       "description": "Live online Year 2 science tutoring aligned to the Australian Curriculum. Sky patterns, sound and changing materials in 40 sessions. Book a free trial class."
     },
-    "us": {
-      "title": "2nd Grade Science Tutoring in the USA | TutorExel",
-      "description": "Live online 2nd grade science tutoring aligned to NGSS. Matter, plants, habitats and landforms in 40 sessions. Book your free trial class today, no card needed."
-    },
-    "ca": {
-      "title": "Grade 2 Science Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 2 science tutoring matched to your province's curriculum. Animals, materials, water and machines in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 2 Science Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 2 science tutoring aligned to the New Zealand Curriculum. Animals, materials, water and machines in 40 sessions. Book a free trial class."
@@ -646,14 +622,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     "au": {
       "title": "Year 3 English Tutoring Online Australia | TutorExel",
       "description": "Live online Year 3 English tutoring aligned to the Australian Curriculum. Reading, writing, spelling and grammar built for NAPLAN. Book a free trial class."
-    },
-    "us": {
-      "title": "3rd Grade English Tutoring in the USA | TutorExel",
-      "description": "Live online 3rd grade English tutoring aligned to Common Core ELA. Reading, writing and grammar in 40 sessions, with state test skills. Book a free trial class."
-    },
-    "ca": {
-      "title": "Grade 3 English Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 3 English tutoring matched to your province's curriculum. Reading, writing, grammar and spelling in 40 sessions. Book a free trial class."
     },
     "nz": {
       "title": "Year 3 English Tutoring in New Zealand | TutorExel",
@@ -665,14 +633,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 3 Maths Tutoring Online Australia | TutorExel",
       "description": "Live online Year 3 maths tutoring aligned to the Australian Curriculum. Times tables, fractions, money and NAPLAN numeracy skills. Book a free trial class."
     },
-    "us": {
-      "title": "3rd Grade Math Tutoring in the USA | TutorExel",
-      "description": "Live online 3rd grade math tutoring aligned to Common Core. Multiplication, fractions and more in 40 sessions. Book your free trial class today, no card needed."
-    },
-    "ca": {
-      "title": "Grade 3 Math Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 3 math tutoring matched to your province's curriculum. Multiplication, fractions, money and time in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 3 Maths Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 3 maths tutoring aligned to the New Zealand Curriculum. 40 sessions, 1-on-1 or small groups, termly mock tests. Book a free trial class."
@@ -682,14 +642,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     "au": {
       "title": "Year 3 Science Tutoring Online Australia | TutorExel",
       "description": "Live online Year 3 science tutoring aligned to the Australian Curriculum. Life cycles, soils, heat and states of matter in 40 sessions. Book a free trial."
-    },
-    "us": {
-      "title": "3rd Grade Science Tutoring in the USA | TutorExel",
-      "description": "Live online 3rd grade science tutoring aligned to NGSS. Life cycles, forces, weather and more in 40 sessions. Book your free trial class today, no card needed."
-    },
-    "ca": {
-      "title": "Grade 3 Science Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 3 science tutoring matched to your province's curriculum. Plants, structures, forces and soil in 40 sessions. Book a free trial class."
     },
     "nz": {
       "title": "Year 3 Science Tutoring in New Zealand | TutorExel",
@@ -701,14 +653,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 4 English Tutoring Online Australia | TutorExel",
       "description": "Live online Year 4 English tutoring aligned to the Australian Curriculum. Reading, writing, grammar and spelling for Year 5 NAPLAN. Book a free trial class."
     },
-    "us": {
-      "title": "4th Grade English Tutoring in the USA | TutorExel",
-      "description": "Live online 4th grade English tutoring aligned to Common Core ELA. Reading, writing and grammar in 40 sessions, with 1-on-1 or small groups. Book a free trial."
-    },
-    "ca": {
-      "title": "Grade 4 English Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 4 English tutoring matched to your province's curriculum. Reading, writing, grammar and Canadian spelling in 40 sessions. Book a free trial."
-    },
     "nz": {
       "title": "Year 4 English Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 4 English tutoring aligned to the New Zealand Curriculum. Reading, writing and grammar in 40 sessions. Book your free trial class today."
@@ -718,14 +662,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     "au": {
       "title": "Year 4 Maths Tutoring Online Australia | TutorExel",
       "description": "Live online Year 4 maths tutoring aligned to the Australian Curriculum. Decimals, fractions and times tables for Year 5 NAPLAN. Book a free trial class."
-    },
-    "us": {
-      "title": "4th Grade Math Tutoring in the USA | TutorExel",
-      "description": "Live online 4th grade math tutoring aligned to Common Core. Fractions, decimals and multi-digit operations in 40 sessions. Book your free trial class."
-    },
-    "ca": {
-      "title": "Grade 4 Math Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 4 math tutoring matched to your province's curriculum. Multiplication, fractions, decimals and money in 40 sessions. Book a free trial class."
     },
     "nz": {
       "title": "Year 4 Maths Tutoring in New Zealand | TutorExel",
@@ -737,14 +673,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 4 Science Tutoring Online Australia | TutorExel",
       "description": "Live online Year 4 science tutoring aligned to the Australian Curriculum. Food chains, the water cycle, forces and materials in 40 sessions. Book a free trial."
     },
-    "us": {
-      "title": "4th Grade Science Tutoring in the USA | TutorExel",
-      "description": "Live online 4th grade science tutoring aligned to NGSS. Energy, waves, Earth's surface and design in 40 sessions, 1-on-1 or small groups. Book a free trial."
-    },
-    "ca": {
-      "title": "Grade 4 Science Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 4 science tutoring matched to your province's curriculum. Habitats, light, sound, gears and rocks in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 4 Science Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 4 science tutoring aligned to the New Zealand Curriculum. Habitats, light, sound, gears and rocks in 40 sessions. Book a free trial class."
@@ -754,14 +682,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     "au": {
       "title": "Year 5 English Tutoring Online Australia | TutorExel",
       "description": "Live online Year 5 English tutoring aligned to the Australian Curriculum. Reading, persuasive writing, grammar and spelling for NAPLAN. Book a free trial."
-    },
-    "us": {
-      "title": "5th Grade English Tutoring in the USA | TutorExel",
-      "description": "Live online 5th grade English tutoring aligned to Common Core ELA. Reading, writing and grammar in 40 sessions, with 1-on-1 or small groups. Book a free trial."
-    },
-    "ca": {
-      "title": "Grade 5 English Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 5 English tutoring matched to your province's curriculum. Reading, writing, grammar and spelling in 40 sessions. Book a free trial class."
     },
     "nz": {
       "title": "Year 5 English Tutoring in New Zealand | TutorExel",
@@ -773,14 +693,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 5 Maths Tutoring Online Australia | TutorExel",
       "description": "Live online Year 5 maths tutoring aligned to the Australian Curriculum. Decimals to thousandths, fractions and percentages for NAPLAN. Book a free trial."
     },
-    "us": {
-      "title": "5th Grade Math Tutoring in the USA | TutorExel",
-      "description": "Live online 5th grade math tutoring aligned to Common Core. Decimals, fractions and volume in 40 sessions. Book your free trial class today, no card needed."
-    },
-    "ca": {
-      "title": "Grade 5 Math Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 5 math tutoring matched to your province's curriculum. Decimals, fractions, percent and volume in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 5 Maths Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 5 maths tutoring aligned to the New Zealand Curriculum. 40 sessions, 1-on-1 or small groups, termly mock tests. Book a free trial class."
@@ -790,14 +702,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     "au": {
       "title": "Year 5 Science Tutoring Online Australia | TutorExel",
       "description": "Live online Year 5 science tutoring aligned to the Australian Curriculum. Adaptations, erosion, light and states of matter in 40 sessions. Book a free trial."
-    },
-    "us": {
-      "title": "5th Grade Science Tutoring in the USA | TutorExel",
-      "description": "Live online 5th grade science tutoring aligned to NGSS. Matter, ecosystems, Earth and space in 40 sessions. Book your free trial class today, no card needed."
-    },
-    "ca": {
-      "title": "Grade 5 Science Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 5 science tutoring matched to your province's curriculum. Body systems, matter, forces and energy in 40 sessions. Book a free trial class."
     },
     "nz": {
       "title": "Year 5 Science Tutoring in New Zealand | TutorExel",
@@ -809,14 +713,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 6 English Tutoring Online Australia | TutorExel",
       "description": "Live online Year 6 English tutoring aligned to the Australian Curriculum. Essay writing, grammar and reading analysis for Year 7. Book a free trial class."
     },
-    "us": {
-      "title": "6th Grade English Tutoring in the USA | TutorExel",
-      "description": "Live online 6th grade English tutoring aligned to Common Core ELA. Reading, argument writing and grammar in 40 sessions. Book your free trial class today."
-    },
-    "ca": {
-      "title": "Grade 6 English Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 6 English tutoring matched to your province's curriculum. Reading, essays, grammar and spelling in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 6 English Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 6 English tutoring aligned to the New Zealand Curriculum. Reading, writing and grammar in 40 sessions. Book your free trial class today."
@@ -826,14 +722,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     "au": {
       "title": "Year 6 Maths Tutoring Online Australia | TutorExel",
       "description": "Live online Year 6 maths tutoring aligned to the Australian Curriculum. Integers, fractions, percentages and algebra for Year 7. Book a free trial class."
-    },
-    "us": {
-      "title": "6th Grade Math Tutoring in the USA | TutorExel",
-      "description": "Live online 6th grade math tutoring aligned to Common Core. Ratios, integers, algebra and statistics in 40 sessions. Book your free trial class today."
-    },
-    "ca": {
-      "title": "Grade 6 Math Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 6 math tutoring matched to your province's curriculum. Fractions, percent, ratios and algebra in 40 sessions. Book a free trial class."
     },
     "nz": {
       "title": "Year 6 Maths Tutoring in New Zealand | TutorExel",
@@ -845,14 +733,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 6 Science Tutoring Online Australia | TutorExel",
       "description": "Live online Year 6 science tutoring aligned to the Australian Curriculum. Habitats, Earth and space, circuits and chemical change. Book a free trial class."
     },
-    "us": {
-      "title": "6th Grade Science Tutoring in the USA | TutorExel",
-      "description": "Live online 6th grade science tutoring aligned to NGSS. Ecosystems, space, matter and energy in 40 sessions. Book your free trial class today, no card needed."
-    },
-    "ca": {
-      "title": "Grade 6 Science Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 6 science tutoring matched to your province's curriculum. Biodiversity, electricity, flight and space in 40 sessions. Book a free trial."
-    },
     "nz": {
       "title": "Year 6 Science Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 6 science tutoring aligned to the New Zealand Curriculum. Biodiversity, electricity, flight and space in 40 sessions. Book a free trial."
@@ -862,14 +742,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     "au": {
       "title": "Year 7 English Tutoring Online Australia | TutorExel",
       "description": "Live online Year 7 English tutoring aligned to the Australian Curriculum. Analytical writing, literature, grammar and NAPLAN skills. Book a free trial class."
-    },
-    "us": {
-      "title": "7th Grade English Tutoring in the USA | TutorExel",
-      "description": "Live online 7th grade English tutoring aligned to Common Core ELA. Analysis, argument writing and grammar in 40 sessions. Book your free trial class today."
-    },
-    "ca": {
-      "title": "Grade 7 English Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 7 English tutoring matched to your province's curriculum. Analysis, essays, grammar and spelling in 40 sessions. Book a free trial class."
     },
     "nz": {
       "title": "Year 7 English Tutoring in New Zealand | TutorExel",
@@ -881,14 +753,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 7 Maths Tutoring Online Australia | TutorExel",
       "description": "Live online Year 7 maths tutoring aligned to the Australian Curriculum. Integers, ratios, algebra, percentages and NAPLAN numeracy skills. Book a free trial."
     },
-    "us": {
-      "title": "7th Grade Math Tutoring in the USA | TutorExel",
-      "description": "Live online 7th grade math tutoring aligned to Common Core. Proportions, rational numbers and equations in 40 sessions. Book your free trial class today."
-    },
-    "ca": {
-      "title": "Grade 7 Math Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 7 math tutoring matched to your province's curriculum. Integers, ratios, percent and algebra in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 7 Maths Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 7 maths tutoring aligned to the New Zealand Curriculum. 40 sessions, 1-on-1 or small groups, termly mock tests. Book a free trial class."
@@ -898,14 +762,6 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     "au": {
       "title": "Year 7 Science Tutoring Online Australia | TutorExel",
       "description": "Live online Year 7 science tutoring aligned to the Australian Curriculum. Classification, ecosystems, forces and particle theory. Book a free trial class."
-    },
-    "us": {
-      "title": "7th Grade Science Tutoring in the USA | TutorExel",
-      "description": "Live online 7th grade science tutoring aligned to NGSS. Cells, body systems, genetics and evolution in 40 sessions, 1-on-1 or small groups. Book a free trial."
-    },
-    "ca": {
-      "title": "Grade 7 Science Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 7 science tutoring matched to your province's curriculum. Ecosystems, mixtures, mechanisms and heat in 40 sessions. Book a free trial class."
     },
     "nz": {
       "title": "Year 7 Science Tutoring in New Zealand | TutorExel",
@@ -917,17 +773,9 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 8 English Tutoring Online Australia | TutorExel",
       "description": "Live online Year 8 English tutoring aligned to the Australian Curriculum. Analytical reading, persuasive writing and literature. Book a free trial class."
     },
-    "ca": {
-      "title": "Grade 8 English Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 8 English tutoring matched to your province's curriculum. Literary analysis, argument and writing in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 8 English Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 8 English tutoring aligned to the New Zealand Curriculum. Analysis, argument and writing in 40 sessions. Book your free trial class today."
-    },
-    "us": {
-      "title": "8th Grade English Tutoring in the USA | TutorExel",
-      "description": "Live online 8th grade English tutoring aligned to Common Core ELA. Analysis, argument writing and grammar in 40 sessions. Book your free trial class today."
     }
   },
   "/subjects/year-8/maths": {
@@ -935,17 +783,9 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 8 Maths Tutoring Online Australia | TutorExel",
       "description": "Live online Year 8 maths tutoring aligned to the Australian Curriculum. Integers, linear algebra, Pythagoras, ratios and probability. Book a free trial."
     },
-    "ca": {
-      "title": "Grade 8 Math Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 8 math tutoring matched to your province's curriculum. Linear relations, Pythagoras and probability in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 8 Maths Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 8 maths tutoring aligned to the New Zealand Curriculum. 40 sessions, 1-on-1 or small groups, termly mock tests. Book a free trial class."
-    },
-    "us": {
-      "title": "8th Grade Math Tutoring in the USA | TutorExel",
-      "description": "Live online 8th grade math tutoring aligned to Common Core. Linear equations, functions and geometry in 40 sessions. Book your free trial class today."
     }
   },
   "/subjects/year-8/science": {
@@ -953,17 +793,9 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 8 Science Tutoring Online Australia | TutorExel",
       "description": "Live online Year 8 science tutoring aligned to the Australian Curriculum. Cells, organ systems, plate tectonics, energy and matter. Book a free trial class."
     },
-    "ca": {
-      "title": "Grade 8 Science Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 8 science tutoring matched to your province's curriculum. Cells, Earth science, energy and matter in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 8 Science Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 8 science tutoring aligned to the New Zealand Curriculum. Cells, Earth science, energy and matter in 40 sessions. Book a free trial class."
-    },
-    "us": {
-      "title": "8th Grade Science Tutoring in the USA | TutorExel",
-      "description": "Live online 8th grade science tutoring aligned to NGSS. Matter, forces, energy, waves and Earth science in 40 sessions. Book your free trial class today."
     }
   },
   "/subjects/year-9/english": {
@@ -971,17 +803,9 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 9 English Tutoring Online Australia | TutorExel",
       "description": "Live online Year 9 English tutoring aligned to the Australian Curriculum. Analytical writing, representation and NAPLAN writing. Book a free trial class."
     },
-    "ca": {
-      "title": "Grade 9 English Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 9 English tutoring matched to your province's curriculum. Analysis, argument and essay writing in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 9 English Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 9 English tutoring aligned to the New Zealand Curriculum. Analysis, argument and writing in 40 sessions. Book your free trial class today."
-    },
-    "us": {
-      "title": "9th Grade English Tutoring in the USA | TutorExel",
-      "description": "Live online 9th grade English tutoring aligned to Common Core ELA. Analysis, argument and writing in 40 sessions, 1-on-1 or small groups. Book a free trial."
     }
   },
   "/subjects/year-9/maths": {
@@ -989,17 +813,9 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 9 Maths Tutoring Online Australia | TutorExel",
       "description": "Live online Year 9 maths tutoring aligned to the Australian Curriculum. Quadratics, trigonometry, exponents and probability for NAPLAN. Book a free trial."
     },
-    "ca": {
-      "title": "Grade 9 Math Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 9 math tutoring matched to your province's curriculum. Quadratics, trigonometry and probability in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 9 Maths Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 9 maths tutoring aligned to the New Zealand Curriculum. 40 sessions, 1-on-1 or small groups, termly mock tests. Book a free trial class."
-    },
-    "us": {
-      "title": "9th Grade Algebra 1 Tutoring in the USA | TutorExel",
-      "description": "Live online 9th grade Algebra 1 tutoring aligned to Common Core. Quadratics, systems and modeling in 40 sessions, 1-on-1 or small groups. Book a free trial."
     }
   },
   "/subjects/year-9/science": {
@@ -1007,17 +823,9 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 9 Science Tutoring Online Australia | TutorExel",
       "description": "Live online Year 9 science tutoring aligned to the Australian Curriculum. Body regulation, the carbon cycle, atoms and chemical reactions. Book a free trial."
     },
-    "ca": {
-      "title": "Grade 9 Science Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 9 science tutoring matched to your province's curriculum. Body systems, carbon cycle, energy and atoms in 40 sessions. Book a free trial."
-    },
     "nz": {
       "title": "Year 9 Science Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 9 science tutoring aligned to the New Zealand Curriculum. Body systems, carbon cycle, energy and atoms in 40 sessions. Book a free trial."
-    },
-    "us": {
-      "title": "9th Grade Science Tutoring in the USA | TutorExel",
-      "description": "Live online 9th grade science tutoring with high school biology aligned to NGSS. Cells, genetics and evolution in 40 sessions. Book a free trial class."
     }
   },
   "/subjects/year-10/english": {
@@ -1025,17 +833,9 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 10 English Tutoring Online Australia | TutorExel",
       "description": "Live online Year 10 English tutoring aligned to the Australian Curriculum. Sustained argument, literary analysis and senior pathways. Book a free trial."
     },
-    "ca": {
-      "title": "Grade 10 English Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 10 English tutoring matched to your province's curriculum. Analysis, argument and literacy test skills in 40 sessions. Book a free trial."
-    },
     "nz": {
       "title": "Year 10 English Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 10 English tutoring aligned to the New Zealand Curriculum. Analysis, argument and writing in 40 sessions. Book your free trial class."
-    },
-    "us": {
-      "title": "10th Grade English Tutoring in the USA | TutorExel",
-      "description": "Live online 10th grade English tutoring aligned to Common Core ELA. Rhetoric, analysis and essays in 40 sessions, 1-on-1 or small groups. Book a free trial."
     }
   },
   "/subjects/year-10/maths": {
@@ -1043,17 +843,9 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 10 Maths Tutoring Online Australia | TutorExel",
       "description": "Live online Year 10 maths tutoring aligned to the Australian Curriculum. Simultaneous equations, trigonometry and senior pathways. Book a free trial class."
     },
-    "ca": {
-      "title": "Grade 10 Math Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 10 math tutoring matched to your province's curriculum. Quadratics, trigonometry and geometry in 40 sessions. Book a free trial class."
-    },
     "nz": {
       "title": "Year 10 Maths Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 10 maths tutoring aligned to the New Zealand Curriculum. 40 sessions, 1-on-1 or small groups, termly mock tests. Book a free trial class."
-    },
-    "us": {
-      "title": "10th Grade Geometry Tutoring in the USA | TutorExel",
-      "description": "Live online 10th grade Geometry tutoring aligned to Common Core. Proofs, trigonometry and circles in 40 sessions, 1-on-1 or small groups. Book a free trial."
     }
   },
   "/subjects/year-10/science": {
@@ -1061,17 +853,9 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
       "title": "Year 10 Science Tutoring Online Australia | TutorExel",
       "description": "Live online Year 10 science tutoring aligned to the Australian Curriculum. Genetics, evolution, the Big Bang, Newton's laws and chemistry. Book a free trial."
     },
-    "ca": {
-      "title": "Grade 10 Science Tutoring Online Canada | TutorExel",
-      "description": "Live online Grade 10 science tutoring matched to your province's curriculum. Genetics, space, climate, forces and chemistry in 40 sessions. Book a free trial."
-    },
     "nz": {
       "title": "Year 10 Science Tutoring in New Zealand | TutorExel",
       "description": "Live online Year 10 science tutoring aligned to the New Zealand Curriculum. Genetics, space, climate, forces and chemistry in 40 sessions. Book a free trial."
-    },
-    "us": {
-      "title": "10th Grade Science Tutoring in the USA | TutorExel",
-      "description": "Live online 10th grade science tutoring aligned to NGSS. Chemistry, physics, space and climate in 40 sessions. Book your free trial class today, no card needed."
     }
   },
   "/subjects/grade-2": {

@@ -1,9 +1,4 @@
-'use client';
-
-import { useState } from 'react';
 import Image from 'next/image';
-import { usePathname } from 'next/navigation';
-import { getCurrentRegion } from '@/utils/regionalLinks';
 import { type RegionCode } from '@/data/regions';
 import { AU_HOME_COPY } from '@/data/copy/au-home';
 import { CA_HOME_COPY } from '@/data/copy/ca-home';
@@ -11,6 +6,7 @@ import { NZ_HOME_COPY } from '@/data/copy/nz-home';
 import { US_HOME_COPY } from '@/data/copy/us-home';
 import { IN_HOME_COPY } from '@/data/copy/in-home';
 import { createFaqSchema } from '@/utils/schema';
+import FaqList from './FaqList';
 import './FAQ.css';
 
 interface FAQProps {
@@ -50,20 +46,15 @@ const defaultFaqData = [
   },
 ];
 
-export default function FAQ({ region }: FAQProps = {}) {
-  const pathname = usePathname() || '';
-  const currentRegion = region || getCurrentRegion(pathname);
+// Server component: picks the region's questions here so only those reach the
+// browser; the accordion itself is the small FaqList client component.
+export default function FAQ({ region = 'au' }: FAQProps = {}) {
+  const currentRegion = region;
   const isAu = currentRegion === 'au';
   const isCa = currentRegion === 'ca';
   const isNz = currentRegion === 'nz';
   const isUs = currentRegion === 'us';
   const isIn = currentRegion === 'in';
-
-  const [openIndex, setOpenIndex] = useState<number>(0);
-
-  const toggleItem = (index: number) => {
-    setOpenIndex(openIndex === index ? -1 : index);
-  };
 
   const faqs = isIn
     ? IN_HOME_COPY.faq.items
@@ -135,30 +126,7 @@ export default function FAQ({ region }: FAQProps = {}) {
           </p>
         </div>
 
-        <div className="faq__list">
-          {faqs.map((item, index) => (
-            <div
-              key={index}
-              className={`faq__item ${openIndex === index ? 'faq__item--open' : ''}`}
-            >
-              <button
-                className="faq__question"
-                onClick={() => toggleItem(index)}
-                aria-expanded={openIndex === index}
-              >
-                <span className="faq__question-text">{item.question}</span>
-                <span className="faq__icon">
-                  <span className="faq__icon-symbol">
-                    {openIndex === index ? '-' : '+'}
-                  </span>
-                </span>
-              </button>
-              <div className={`faq__answer ${openIndex === index ? 'faq__answer--open' : ''}`}>
-                <div className="faq__answer-content">{item.answer}</div>
-              </div>
-            </div>
-          ))}
-        </div>
+        <FaqList items={faqs} />
       </div>
     </section>
   );

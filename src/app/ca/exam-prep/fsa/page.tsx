@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./fsa.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "BC FSA Test Prep Online | Grades 4 and 7 | TutorExel",
-  description:
-    "Online FSA prep for British Columbia students in Grades 4 and 7. B.C. curriculum reading, writing and numeracy lessons with practice. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/ca/exam-prep/fsa" },
-};
+  description: "Online FSA prep for British Columbia students in Grades 4 and 7. B.C. curriculum reading, writing and numeracy lessons with practice. Book a free assessment.",
+  path: "/exam-prep/fsa",
+  region: "ca",
+});
 
 const jsonLd = [
   {

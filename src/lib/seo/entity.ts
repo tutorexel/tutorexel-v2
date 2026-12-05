@@ -67,8 +67,13 @@ export function organizationJsonLd(region: Region = "au") {
     "@id": ORG_ID,
     name: "TutorExel",
     url: isIn ? `${SITE}/in` : SITE,
-    logo: `${SITE}/images/logo.svg`,
-    image: `${SITE}/images/og-hero.jpg`,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE}/images/logo-600.png`,
+      width: 600,
+      height: 100,
+    },
+    image: `${SITE}/images/og-default.jpg`,
     description: isIn
       ? "Live online tutoring in Maths, English and Science for school students in India, delivered 1-on-1 or in small groups and aligned to CBSE and ICSE curriculum."
       : "Live online tutoring in Maths, English and Science for school students in Australia, the United States, Canada and New Zealand, delivered 1-on-1 or in small groups and aligned to each country's curriculum.",

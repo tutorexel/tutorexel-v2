@@ -1,5 +1,6 @@
 import { Metadata } from "next";
-import { buildMetadata, getRegionalAlternates, REGION_OG_LOCALE_MAP, INDEXABLE_ROBOTS, NOINDEX_ROBOTS } from "@/utils/seo";
+import { buildMetadata, REGION_OG_LOCALE_MAP, INDEXABLE_ROBOTS, NOINDEX_ROBOTS, blogMetaTitle, blogMetaDescription } from "@/utils/seo";
+import { getBlogAlternates } from "@/lib/blog-alternates";
 import { notFound, permanentRedirect } from "next/navigation";
 import JsonLd from "@/components/seo/JsonLd";
 import { createBlogPostingSchema, createBreadcrumbSchema } from "@/utils/schema";
@@ -39,8 +40,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const isSample = slug === "sample-article-us" || slug.startsWith("sample-article");
   if (isSample || post.noindex) {
     return buildMetadata({
-      title: post.metaTitle?.trim() || `${post.title} | TutorExel`,
-      description: post.metaDescription?.trim() || post.dek?.trim() || post.excerpt || "",
+      title: blogMetaTitle(post),
+      description: blogMetaDescription(post),
       path: `/blog/${post.slug}`,
       region: "us",
       noindex: true,
@@ -48,9 +49,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   const imgSrc = getPostImageUrl(post.mainImage, post.imageUrl);
-  const metaTitle = post.metaTitle?.trim() || `${post.title} | TutorExel`;
-  const metaDescription = post.metaDescription?.trim() || post.dek?.trim() || post.excerpt || "";
-  const alternates = getRegionalAlternates('/blog/' + post.slug, 'us');
+  const metaTitle = blogMetaTitle(post);
+  const metaDescription = blogMetaDescription(post);
+  const alternates = await getBlogAlternates(post.slug, 'us');
   const canonicalUrl = alternates.canonical;
 
   return {

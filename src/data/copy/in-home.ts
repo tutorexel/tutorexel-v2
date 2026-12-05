@@ -182,11 +182,11 @@ export const IN_HOME_COPY = {
     line2: "Transparent monthly billing in INR for Classes 2 to 10.",
     footnote: "Pricing excludes any taxes unless otherwise specified.",
     countryTabs: [
-      { label: "India", href: "/in/pricing", code: "in", flag: "https://flagcdn.com/80x60/in.png", active: true },
-      { label: "Australia", href: "/pricing", code: "au", flag: "https://flagcdn.com/80x60/au.png" },
-      { label: "USA", href: "/us/pricing", code: "us", flag: "https://flagcdn.com/80x60/us.png" },
-      { label: "Canada", href: "/ca/pricing", code: "ca", flag: "https://flagcdn.com/80x60/ca.png" },
-      { label: "New Zealand", href: "/nz/pricing", code: "nz", flag: "https://flagcdn.com/80x60/nz.png" },
+      { label: "India", href: "/in/pricing", code: "in", flag: "/images/flags/in.png", active: true },
+      { label: "Australia", href: "/pricing", code: "au", flag: "/images/flags/au.png" },
+      { label: "USA", href: "/us/pricing", code: "us", flag: "/images/flags/us.png" },
+      { label: "Canada", href: "/ca/pricing", code: "ca", flag: "/images/flags/ca.png" },
+      { label: "New Zealand", href: "/nz/pricing", code: "nz", flag: "/images/flags/nz.png" },
     ],
     plans: [
       {

@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./ncea.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "NCEA Readiness Online NZ | Literacy and Numeracy | TutorExel",
-  description:
-    "Online NCEA readiness for Years 9 and 10. Literacy and numeracy co-requisite practice in reading, writing and maths. Book a free assessment today.",
-  alternates: { canonical: "https://www.tutorexel.com/nz/exam-prep/ncea" },
-};
+  description: "Online NCEA readiness for Years 9 and 10. Literacy and numeracy co-requisite practice in reading, writing and maths. Book a free assessment today.",
+  path: "/exam-prep/ncea",
+  region: "nz",
+});
 
 const jsonLd = [
   {

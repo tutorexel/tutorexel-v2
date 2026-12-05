@@ -22,12 +22,12 @@ export default function HomeV1() {
   return (
     <>
       <HeroV1 />
-      <YearLevels />
-      <HowItWorks />
-      <Testimonials />
-      <Pricing />
-      <FAQ />
-      <CTA />
+      <YearLevels region="ca" />
+      <HowItWorks region="ca" />
+      <Testimonials region="ca" />
+      <Pricing region="ca" />
+      <FAQ region="ca" />
+      <CTA region="ca" />
     </>
   );
 }

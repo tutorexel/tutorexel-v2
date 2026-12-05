@@ -4,7 +4,7 @@ export const blogs = [
   {
     id: 1, slug: "introducing-tutorexel-personalised-online-tutoring", date: "December 20, 2024", title: "Introducing TutorExel: Personalised Online Tutoring for Students",
     category: "General",
-    image: "/images/blog/blog1.jpg",
+    image: "/images/blog/blog1.webp",
     excerpt: "Welcome to TutorExel, your go-to platform for personalised online tutoring!",
     content: (
       <>
@@ -145,7 +145,7 @@ export const blogs = [
   {
     id: 2, slug: "how-tutorexel-works-diagnostic-test-learning-plan", date: "December 20, 2024", title: "How TutorExel Works: From Free Diagnostic Test to Tailored Learning Plan",
     category: "Mathematics",
-    image: "/images/blog/blog2.jpg",
+    image: "/images/blog/blog2.webp",
     excerpt: "At TutorExel, we know that no two children learn in exactly the same way. Some need more time to understand concepts,",
     content: (
       <>
@@ -268,7 +268,7 @@ export const blogs = [
   {
     id: 3, slug: "why-australian-students-need-more-than-school-support", date: "December 20, 2024", title: "Why Students Need More Than School Support in 2025",
     category: "English",
-    image: "/images/blog/blog3.jpg",
+    image: "/images/blog/blog3.webp",
     excerpt: "From national assessments like NAPLAN and ICAS to rapidly changing digital skills and higher academic competition, students need more than just classroom lessons to thrive",
     content: (
       <>
@@ -489,7 +489,7 @@ export const blogs = [
   {
     id: 4, slug: "why-national-assessments-matter-naplan-icas", date: "December 20, 2024", title: "Why National Assessments Matter (NAPLAN and ICAS)",
     category: "Exam Prep",
-    image: "/images/blog/blog4.jpg",
+    image: "/images/blog/blog4.webp",
     excerpt: "For many families across Australia, NAPLAN and ICAS are more than just school tests. They are benchmarks that measure how well a student is performing compared to their peers and highlight",
     content: (
       <>
@@ -588,7 +588,7 @@ export const blogs = [
   {
     id: 5, slug: "tutorexel-approach-structured-lessons-worksheets", date: "December 20, 2024", title: "The TutorExel Approach: Structured Lessons, Worksheets, and Personal Guidance",
     category: "Health",
-    image: "/images/blog/blog5.jpg",
+    image: "/images/blog/blog5.webp",
     excerpt: "Tutoring is not new, but the way it is delivered makes all the difference. Some students attend traditional coaching centres where classes are large and general.",
     content: (
       <>
@@ -712,7 +712,7 @@ export const blogs = [
   {
     id: 6, slug: "personalised-tutoring-builds-confidence-not-just-grades", date: "December 20, 2024", title: "Why Personalised Tutoring Builds Confidence, Not Just Grades",
     category: "English",
-    image: "/images/blog/blog6.jpg",
+    image: "/images/blog/blog6.webp",
     excerpt: "When parents look for tutoring, the first thought is often: “I want my child’s marks to improve.” And while grades are important, they are only one part of the bigger picture.",
     content: (
       <>
@@ -826,7 +826,7 @@ export const blogs = [
   {
     id: 7, slug: "monthly-report-cards-help-parents-track-progress", date: "January 15, 2025", title: "How Our Monthly Report Cards Help Parents Track Real Progress",
     category: "Mathematics",
-    image: "/images/blog/blog7.jpg",
+    image: "/images/blog/blog7.webp",
     excerpt: "Many tutoring services provide worksheets, tests, and classes, but very few offer clear, consistent feedback. ",
     content: (
       <>
@@ -943,7 +943,7 @@ export const blogs = [
   {
     id: 8, slug: "parents-guide-choosing-right-online-tutor", date: "January 15, 2025", title: "A Parent’s Guide: Choosing the Right Online Tutor for Your Child",
     category: "Health",
-    image: "/images/blog/blog8.jpg",
+    image: "/images/blog/blog8.webp",
     excerpt: "Every parent wants the best for their child’s education. Whether it’s catching up on missed concepts, preparing for NAPLAN or ICAS, or extending beyond the classroom, tutoring can make a big difference.",
     content: (
       <>
@@ -1062,7 +1062,7 @@ export const blogs = [
   {
     id: 9, slug: "online-tutoring-vs-traditional-tutoring", date: "January 15, 2025", title: "Online Tutoring vs Traditional Tutoring: Which Works Best for Today’s Students?",
     category: "English",
-    image: "/images/blog/blog9.jpg",
+    image: "/images/blog/blog9.webp",
     excerpt: "Tutoring has always played an important role in helping students catch up, stay on track, or excel beyond the classroom. Traditionally, tutoring meant sitting across the table from a teacher,",
     content: (<>
       <h4>A New Era of Learning</h4>
@@ -1217,7 +1217,7 @@ export const blogs = [
   {
     id: 10, slug: "benefits-of-group-classes-collaborative-learning", date: "January 15, 2025", title: "The Benefits of Group Classes and Collaborative Learning",
     category: "Mathematics",
-    image: "/images/blog/blog10.jpg",
+    image: "/images/blog/blog10.webp",
     excerpt: "At TutorExel, we offer both one-to-one and group classes, because we know that every child benefits differently depending on their learning style and personality. ",
     content: (<>
       <h4>Rethinking Tutoring: Beyond One-to-One</h4>
@@ -1343,7 +1343,7 @@ export const blogs = [
   {
     id: 11, slug: "tutorexel-online-methodology-lms-interactive-learning", date: "January 15, 2025", title: "Inside TutorExel’s Online Methodology: How Our LMS Makes Learning Interactive",
     category: "General",
-    image: "/images/blog/blog11.jpg",
+    image: "/images/blog/blog11.webp",
     excerpt: "At TutorExel, we’ve built something different. Our Learning Management System (LMS) is at the heart of how we deliver lessons, practice, and feedback.",
     content: (<>
       <h4>Moving Beyond Traditional Tutoring</h4>
@@ -1470,7 +1470,7 @@ export const blogs = [
   {
     id: 12, slug: "keeping-tutoring-stress-free-health-learning-screen-time", date: "January 15, 2025", title: "Keeping Tutoring Stress-Free: Balancing Health, Learning, and Screen Time",
     category: "General",
-    image: "/images/blog/blog12.jpg",
+    image: "/images/blog/blog12.webp",
     excerpt: "We believe tutoring should never be a burden. Our model is designed to be structured yet flexible, ensuring children get the academic support they need without sacrificing health, ",
     content: (
       <>
@@ -1584,7 +1584,7 @@ export const blogs = [
   {
     id: 13, slug: "parents-guide-how-tutorexel-keeps-you-informed", date: "February 10, 2025", title: "A Parent’s Guide to Clarity — How TutorExel Keeps You Informed About Your Child’s Learning",
     category: "Exam Prep",
-    image: "/images/blog/blog13.jpg",
+    image: "/images/blog/blog13.webp",
     excerpt: "This is not because parents don’t care — but because communication often comes in fragments. Schools are stretched, and the real details of curriculum progress are rarely shared consistently",
     content: (
       <>
@@ -1666,7 +1666,7 @@ export const blogs = [
   {
     id: 14, slug: "every-4th-class-counts-regular-tests-make-learning-stick", date: "February 10, 2025", title: "Every 4th Class Counts — Why Regular Tests Make Learning Stick",
     category: "Mathematics",
-    image: "/images/blog/blog14.jpg",
+    image: "/images/blog/blog14.webp",
     excerpt: "A single “big test” approach may measure performance, but it doesn’t always support learning.",
     content: (
       <>
@@ -1749,7 +1749,7 @@ export const blogs = [
   {
     id: 15, slug: "open-books-open-learning-transparency-at-tutorexel", date: "February 10, 2025", title: "Open Books, Open Learning — Why Transparency Matters at TutorExel",
     category: "Health",
-    image: "/images/blog/blog15.jpg",
+    image: "/images/blog/blog15.webp",
     excerpt: "TutorExel takes a different stand: education should be transparent. Lesson slides are always shared.",
     content: (
       <>
@@ -1821,7 +1821,7 @@ export const blogs = [
   {
     id: 16, slug: "beyond-class-hours-extra-practice-independent-learners", date: "February 10, 2025", title: "Beyond Class Hours — How Extra Practice Builds Independent Learners",
     category: "English",
-    image: "/images/blog/blog16.jpg",
+    image: "/images/blog/blog16.webp",
     excerpt: "At TutorExel, each session includes: In-class worksheets for reinforcement. Take-home worksheets to apply concepts.",
     content: (
       <>
@@ -1890,7 +1890,7 @@ export const blogs = [
   {
     id: 17, slug: "strong-foundations-first-dont-rush-learning", date: "February 10, 2025", title: "Strong Foundations First — Why We Don’t Rush Learning at TutorExel",
     category: "General",
-    image: "/images/blog/blog17.jpg",
+    image: "/images/blog/blog17.webp",
     excerpt: "Memorisation without understanding. Gaps that grow into major obstacles.",
     content: (
       <>
@@ -1952,7 +1952,7 @@ export const blogs = [
   {
     id: 18, slug: "stress-to-strategy-naplan-icas-prep-saves-time", date: "March 5, 2025", title: "From Stress to Strategy — How Built-In NAPLAN & ICAS Prep Saves Parents Time",
     category: "Mathematics",
-    image: "/images/blog/blog18.png",
+    image: "/images/blog/blog18.webp",
     excerpt: "The stress is real. Children feel pressured, parents feel helpless, and the cycle repeats every year.",
     content: (
       <>
@@ -2017,7 +2017,7 @@ export const blogs = [
   {
     id: 19, slug: "one-on-one-vs-small-group-tutoring", date: "March 5, 2025", title: "One-on-One vs. Small Group Tutoring — Helping Parents Choose What’s Best",
     category: "General",
-    image: "/images/blog/blog19.jpg",
+    image: "/images/blog/blog19.webp",
     excerpt: "One-on-One Tutoring Strengths: personalised attention, flexible pace, gap-filling. Considerations: less peer interaction, can feel intense.",
     content: (
       <>
@@ -2100,7 +2100,7 @@ export const blogs = [
   {
     id: 20, slug: "affordable-flexible-from-home-why-parents-love-tutorexel", date: "March 5, 2025", title: "Affordable, Flexible, and From Home — Why Parents Love TutorExel",
     category: "Health",
-    image: "/images/blog/blog20.jpg",
+    image: "/images/blog/blog20.webp",
     excerpt: "Affordable pricing without lowering quality. Learn from home — safe, comfortable, no wasted travel.",
     content: (
       <>
@@ -2169,7 +2169,7 @@ export const blogs = [
   {
     id: 21, slug: "one-login-zero-hassle-all-in-one-portal", date: "March 5, 2025", title: "One Login, Zero Hassle — Why Parents Love Our All-in-One Portal",
     category: "Exam Prep",
-    image: "/images/blog/blog21.jpg",
+    image: "/images/blog/blog21.webp",
     excerpt: "If you’ve ever tried to keep track of your child’s learning across multiple platforms, you know how exhausting it can be",
     content: (
       <>
@@ -2257,7 +2257,7 @@ export const blogs = [
   {
     id: 22, slug: "risk-free-tutoring-free-trial-refund-policy", date: "March 5, 2025", title: "Risk-Free Tutoring — How Our Free Trial and Refund Policy Build Parent Trust",
     category: "General",
-    image: "/images/blog/blog22.jpg",
+    image: "/images/blog/blog22.webp",
     excerpt: "Traditional tutoring often demands upfront payments, locking parents in before they even know if it’s the right fit. No wonder families feel nervous",
     content: (
       <>

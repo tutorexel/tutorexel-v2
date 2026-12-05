@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./exam-prep.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "PAT, e-asTTle, ICAS and Scholarship Test Prep Online | TutorExel",
-  description:
-    "Online exam prep for Years 2 to 10: PAT, e-asTTle, ICAS, scholarship tests and NCEA literacy and numeracy. Mock tests and live tutoring. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/nz/exam-prep" },
-};
+  description: "Online exam prep for Years 2 to 10: PAT, e-asTTle, ICAS, scholarship tests and NCEA literacy and numeracy. Mock tests and live tutoring. Book a free assessment.",
+  path: "/exam-prep",
+  region: "nz",
+});
 
 const jsonLd = [
   {

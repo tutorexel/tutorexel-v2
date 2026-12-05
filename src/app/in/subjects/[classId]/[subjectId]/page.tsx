@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import SubjectDetailView from "@/components/subjects/SubjectDetailView";
+import { getSubjectDetailData } from "@/data/subject-detail-props";
 import { buildMetadata } from "@/utils/seo";
 
 export function generateStaticParams() {
@@ -46,5 +47,5 @@ export default async function InSubjectDetailPage({ params }: Props) {
     notFound();
   }
 
-  return <SubjectDetailView region="in" />;
+  return <SubjectDetailView region="in" {...getSubjectDetailData("in", classId, subjectId)} />;
 }

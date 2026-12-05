@@ -138,7 +138,8 @@ export const PAGE_AVAILABILITY: PageAvailabilityConfig[] = [
   // Canadian Pages
   { path: "/exam-prep/eqao", regions: ["ca"], isMarketUnique: true },
   { path: "/exam-prep/osslt", regions: ["ca"], isMarketUnique: true },
-  { path: "/exam-prep/pat", regions: ["ca", "nz"] },
+  // CA PAT (Alberta Provincial Achievement Tests) and NZ PAT (Progressive Achievement Tests) are different exams
+  { path: "/exam-prep/pat", regions: ["ca", "nz"], isMarketUnique: true },
   { path: "/exam-prep/fsa", regions: ["ca"], isMarketUnique: true },
   { path: "/exam-prep/gifted", regions: ["ca"], isMarketUnique: true },
   { path: "/online-tutoring/toronto", regions: ["ca"], isMarketUnique: true },
@@ -180,6 +181,23 @@ export const PAGE_AVAILABILITY: PageAvailabilityConfig[] = [
   { path: "/online-tutoring/indore", regions: ["in"], isMarketUnique: true },
   { path: "/online-tutoring/ludhiana", regions: ["in"], isMarketUnique: true },
 ];
+
+/**
+ * Closest page that exists for a region: the path itself if that region has
+ * it, otherwise the nearest parent that does (e.g. /exam-prep/naplan becomes
+ * /exam-prep for the US), falling back to "/" (the region home).
+ * Paths not listed in PAGE_AVAILABILITY are treated as unknown, so only their
+ * listed parents are considered.
+ */
+export function getNearestAvailablePath(rawPath: string, region: RegionCode): string {
+  let path = normalizeCleanPath(rawPath);
+  while (path !== "/") {
+    const entry = PAGE_AVAILABILITY.find((p) => p.path === path);
+    if (entry && entry.regions.includes(region)) return path;
+    path = path.slice(0, path.lastIndexOf("/")) || "/";
+  }
+  return "/";
+}
 
 export function getPageAvailability(rawPath: string): RegionCode[] {
   const cleanPath = normalizeCleanPath(rawPath);

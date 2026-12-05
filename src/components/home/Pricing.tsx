@@ -1,19 +1,13 @@
-'use client';
-
-import { useState, useEffect } from 'react';
-import { usePathname } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import RegionLink from '@/components/shared/RegionLink';
-import { getCurrentRegion } from '@/utils/regionalLinks';
-import { type RegionCode } from '@/data/regions';
+import { getPublicRegions, type RegionCode } from '@/data/regions';
 import { AU_HOME_COPY } from '@/data/copy/au-home';
 import { CA_HOME_COPY } from '@/data/copy/ca-home';
 import { NZ_HOME_COPY } from '@/data/copy/nz-home';
 import { US_HOME_COPY } from '@/data/copy/us-home';
 import { IN_HOME_COPY } from '@/data/copy/in-home';
 import { PRICING_DATA } from '@/data/pricing';
-import { getCountries, type Country } from '@/components/shared/CountryTabs';
 import './Pricing.css';
 
 interface PricingProps {
@@ -120,22 +114,17 @@ function CheckIcon() {
   );
 }
 
-export default function Pricing({ region }: PricingProps = {}) {
-  const pathname = usePathname() || '';
-  const currentRegion = region || getCurrentRegion(pathname);
+// Server-compatible (no hooks): the caller passes the region, and from a server page only that
+// region's copy is rendered without shipping all five regions' copy as JavaScript.
+export default function Pricing({ region = 'au' }: PricingProps = {}) {
+  const currentRegion = region;
   const isAu = currentRegion === 'au';
   const isCa = currentRegion === 'ca';
   const isNz = currentRegion === 'nz';
   const isUs = currentRegion === 'us';
   const isIn = currentRegion === 'in';
-  const regionCountries = getCountries(currentRegion);
-  const initialCountry = regionCountries.find((c) => c.code === currentRegion) || regionCountries[0];
-  const [selectedCountry, setSelectedCountry] = useState<Country>(initialCountry);
-
-  useEffect(() => {
-    const current = regionCountries.find((c) => c.code === currentRegion) || regionCountries[0];
-    setSelectedCountry(current);
-  }, [currentRegion]);
+  const regionCountries = getPublicRegions(currentRegion);
+  const selectedCountry = regionCountries.find((c) => c.code === currentRegion) || regionCountries[0];
 
   if (isIn) {
     return (

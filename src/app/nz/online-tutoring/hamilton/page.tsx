@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./hamilton.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Hamilton, NZ | TutorExel",
-  description:
-    "Online tutoring in Hamilton. Live maths, English and science for Years 2 to 10 with PAT and ICAS prep. Small groups or 1-on-1. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/nz/online-tutoring/hamilton" },
-};
+  description: "Online tutoring in Hamilton. Live maths, English and science for Years 2 to 10 with PAT and ICAS prep. Small groups or 1-on-1. Book a free assessment.",
+  path: "/online-tutoring/hamilton",
+  region: "nz",
+});
 
 const jsonLd = [
   {

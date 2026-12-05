@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./selective.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Selective School Test Preparation Online | NSW and VIC | TutorExel",
-  description:
-    "Online selective high school test preparation for NSW Year 6 and Victorian Year 8. Reading, writing, maths and thinking skills. Book a free assessment today.",
-  alternates: { canonical: "https://www.tutorexel.com/exam-prep/selective" },
-};
+  description: "Online selective high school test preparation for NSW Year 6 and Victorian Year 8. Reading, writing, maths and thinking skills. Book a free assessment today.",
+  path: "/exam-prep/selective",
+  region: "au",
+});
 
 const jsonLd = [
   {

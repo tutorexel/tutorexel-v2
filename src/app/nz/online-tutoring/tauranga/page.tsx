@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./tauranga.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Tauranga, NZ | TutorExel",
-  description:
-    "Online tutoring in Tauranga. Live maths, English and science for Years 2 to 10 with PAT and ICAS prep. Small groups or 1-on-1. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/nz/online-tutoring/tauranga" },
-};
+  description: "Online tutoring in Tauranga. Live maths, English and science for Years 2 to 10 with PAT and ICAS prep. Small groups or 1-on-1. Book a free assessment.",
+  path: "/online-tutoring/tauranga",
+  region: "nz",
+});
 
 const jsonLd = [
   {

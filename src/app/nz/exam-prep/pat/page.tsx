@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./pat.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "PAT Preparation Online NZ | Years 3 to 10 | TutorExel",
-  description:
-    "Online PAT preparation for Years 3 to 10. Maths, reading and punctuation tutoring that builds real skills for school progress tests. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/nz/exam-prep/pat" },
-};
+  description: "Online PAT preparation for Years 3 to 10. Maths, reading and punctuation tutoring that builds real skills for school progress tests. Book a free assessment.",
+  path: "/exam-prep/pat",
+  region: "nz",
+});
 
 const jsonLd = [
   {

@@ -45,6 +45,16 @@ Each region has its own section with local grade or year names, curriculum stand
 
 Each grade and subject page describes a 40-session course with term-by-term topics. Families can book a free assessment or a free trial lesson.
 
+## Key facts
+- Format: live online lessons with a human tutor, 1-on-1 or in small groups
+- Subjects: Maths, English and Science; piano and guitar as co-curricular lessons
+- Ages: school Years (or Grades) 2 to 10
+- Curriculum: lessons follow the child's own school curriculum in each country
+- Exam preparation: national, state and selective-entry tests for each country (see the exam prep pages below)
+- Getting started: book a free assessment or a free trial lesson
+- Prices: monthly plans in local currency, listed on each country's pricing page
+- Research: the Australian Tutoring Report 2026 (https://www.tutorexel.com/research/australian-tutoring-report-2026)
+
 ## Australia
 - [Home](https://www.tutorexel.com/)
 - [Subjects by year](https://www.tutorexel.com/subjects)
@@ -81,7 +91,13 @@ Each grade and subject page describes a 40-session course with term-by-term topi
 ## Company
 - [About](https://www.tutorexel.com/about)
 - [Contact](https://www.tutorexel.com/contact)
-- [Blog](https://www.tutorexel.com/blog)
+- [Research](https://www.tutorexel.com/research)
+
+## Learning Hub (articles for parents)
+- [Australia](https://www.tutorexel.com/blog)
+- [United States](https://www.tutorexel.com/us/blog)
+- [Canada](https://www.tutorexel.com/ca/blog)
+- [New Zealand](https://www.tutorexel.com/nz/blog)
 
 ## Optional
 - [Sitemap](https://www.tutorexel.com/sitemap.xml)

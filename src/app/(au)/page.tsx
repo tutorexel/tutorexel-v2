@@ -19,10 +19,10 @@ export default function Home() {
       <Hero region="au" />
       <YearLevels region="au" />
       <HowItWorks region="au" />
-      <Testimonials />
+      <Testimonials region="au" />
       <Pricing region="au" />
       <FAQ region="au" />
-      <CTA region="au" />
+      <CTA region="au" isHome />
     </>
   );
 }

@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./pat.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Alberta PAT Test Prep Online | Grades 6 and 9 | TutorExel",
-  description:
-    "Online Alberta PAT prep for Grades 6 and 9. Programs of study aligned English, math and science lessons with mock tests. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/ca/exam-prep/pat" },
-};
+  description: "Online Alberta PAT prep for Grades 6 and 9. Programs of study aligned English, math and science lessons with mock tests. Book a free assessment.",
+  path: "/exam-prep/pat",
+  region: "ca",
+});
 
 const jsonLd = [
   {

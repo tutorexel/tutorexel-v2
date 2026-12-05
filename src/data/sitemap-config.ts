@@ -3,10 +3,16 @@ import { isRegionPublic } from "@/data/regions";
 import { REGION_LOCALE_MAP, type Region } from "@/utils/seo";
 import { getAllSlugsForSitemap } from "@/lib/blog-data";
 import { safeRedisGet } from "@/lib/admin-redis";
+import { buildBlogLanguages } from "@/lib/blog-alternates";
 
-export const STATIC_LAST_MODIFIED = "2026-10-13T00:00:00+10:00";
 export const SITEMAP_BASE_URL = "https://www.tutorexel.com";
 
+/**
+ * Known last-changed dates for pages whose content is edited on a schedule.
+ * Other static pages carry no <lastmod>: a single hardcoded date on every URL
+ * tells search engines nothing and teaches them to ignore lastmod altogether.
+ * Add a page here (with the real date) when its content changes meaningfully.
+ */
 const PAGE_LASTMOD_MAP: Record<string, string> = {
   "/privacy": "2026-10-06T00:00:00Z",
   "/terms": "2026-10-06T00:00:00Z",
@@ -59,7 +65,7 @@ const PAGE_IMAGES_MAP: Record<string, string[]> = {
 
 export interface SitemapUrlEntry {
   loc: string;
-  lastmod: string;
+  lastmod?: string;
   images: string[];
   alternates: Record<string, string>;
 }
@@ -135,7 +141,7 @@ export async function getRegionSitemapUrls(region: RegionCode): Promise<SitemapU
     }
 
     const images = PAGE_IMAGES_MAP[entry.path] || [];
-    const pageLastmod = PAGE_LASTMOD_MAP[entry.path] || STATIC_LAST_MODIFIED;
+    const pageLastmod = PAGE_LASTMOD_MAP[entry.path];
 
     result.push({
       loc: pageUrl,
@@ -154,6 +160,12 @@ export async function getRegionSitemapUrls(region: RegionCode): Promise<SitemapU
 
   try {
     const sanityPosts = await getAllSlugsForSitemap();
+    const publishedBlogKeys = new Set<string>();
+    for (const post of sanityPosts) {
+      if (!post.slug || post.noindex) continue;
+      const r = (post.region?.toLowerCase() || "au");
+      publishedBlogKeys.add(`${["au", "us", "ca", "nz", "in"].includes(r) ? r : "au"}:${post.slug}`);
+    }
     const validPosts = sanityPosts.filter((post) => {
       if (!post.slug) return false;
       if (post.noindex) return false;
@@ -175,32 +187,17 @@ export async function getRegionSitemapUrls(region: RegionCode): Promise<SitemapU
         continue;
       }
 
-      let lastmod = STATIC_LAST_MODIFIED;
-      if (post._updatedAt) {
-        try {
-          const d = new Date(post._updatedAt);
-          if (!isNaN(d.getTime())) {
-            lastmod = d.toISOString();
-          }
-        } catch {
-          lastmod = STATIC_LAST_MODIFIED;
-        }
-      } else if (post.publishedAt) {
-        try {
-          const d = new Date(post.publishedAt);
-          if (!isNaN(d.getTime())) {
-            lastmod = d.toISOString();
-          }
-        } catch {
-          lastmod = STATIC_LAST_MODIFIED;
+      let lastmod: string | undefined;
+      for (const raw of [post._updatedAt, post.publishedAt]) {
+        if (!raw) continue;
+        const d = new Date(raw);
+        if (!isNaN(d.getTime())) {
+          lastmod = d.toISOString();
+          break;
         }
       }
 
-      const locale = REGION_LOCALE_MAP[region as Region];
-      const alternates: Record<string, string> = {
-        [locale]: postUrl,
-        "x-default": postUrl,
-      };
+      const alternates = buildBlogLanguages(post.slug, region as Region, publishedBlogKeys);
 
       const images: string[] = [];
       if (post.imageUrl) {
@@ -231,7 +228,7 @@ export async function getRegionSitemapUrls(region: RegionCode): Promise<SitemapU
         if (item.loc && !redisExcluded.has(item.loc)) {
           result.push({
             loc: item.loc,
-            lastmod: item.lastmod || STATIC_LAST_MODIFIED,
+            lastmod: item.lastmod || undefined,
             images: [],
             alternates: {},
           });
@@ -245,10 +242,15 @@ export async function getRegionSitemapUrls(region: RegionCode): Promise<SitemapU
   return result;
 }
 
-export function getMaxLastmod(urls: SitemapUrlEntry[]): string {
-  let maxDate = STATIC_LAST_MODIFIED;
+/** Latest lastmod across a sitemap's URLs, or undefined when none carry one. */
+export function getMaxLastmod(urls: SitemapUrlEntry[]): string | undefined {
+  let maxTime = -Infinity;
+  let maxDate: string | undefined;
   for (const item of urls) {
-    if (item.lastmod > maxDate) {
+    if (!item.lastmod) continue;
+    const t = new Date(item.lastmod).getTime();
+    if (!isNaN(t) && t > maxTime) {
+      maxTime = t;
       maxDate = item.lastmod;
     }
   }
@@ -267,8 +269,7 @@ export function renderUrlSetXml(urls: SitemapUrlEntry[]): string {
 
     return `  <url>
     <loc>${escapeXml(u.loc)}</loc>
-    <lastmod>${escapeXml(u.lastmod)}</lastmod>
-${alternateNodes ? alternateNodes + "\n" : ""}${imageNodes ? imageNodes + "\n" : ""}  </url>`;
+${u.lastmod ? `    <lastmod>${escapeXml(u.lastmod)}</lastmod>\n` : ""}${alternateNodes ? alternateNodes + "\n" : ""}${imageNodes ? imageNodes + "\n" : ""}  </url>`;
   }).join("\n");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -281,14 +282,13 @@ ${urlNodes}
 
 export interface SitemapIndexEntry {
   loc: string;
-  lastmod: string;
+  lastmod?: string;
 }
 
 export function renderSitemapIndexXml(sitemaps: SitemapIndexEntry[]): string {
   const sitemapNodes = sitemaps.map((s) => `  <sitemap>
     <loc>${escapeXml(s.loc)}</loc>
-    <lastmod>${escapeXml(s.lastmod)}</lastmod>
-  </sitemap>`).join("\n");
+${s.lastmod ? `    <lastmod>${escapeXml(s.lastmod)}</lastmod>\n` : ""}  </sitemap>`).join("\n");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="/sitemap.xsl"?>

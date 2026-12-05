@@ -803,6 +803,8 @@ export default function BlogArticleView({
             <img
               src={featuredImgSrc}
               alt={post.title}
+              fetchPriority="high"
+              decoding="async"
               onError={() => setImageError(true)}
             />
           ) : null}
@@ -911,6 +913,7 @@ export default function BlogArticleView({
                             <img
                               src={typeof tile.image === "string" ? tile.image : tile.image.url}
                               alt={tile.title}
+                              loading="lazy"
                               style={{ width: 22, height: 22, objectFit: "contain" }}
                             />
                           ) : (
@@ -1006,6 +1009,7 @@ export default function BlogArticleView({
                             <img
                               src={typeof feat.image === "string" ? feat.image : feat.image.url}
                               alt={feat.title}
+                              loading="lazy"
                               style={{ width: 22, height: 22, objectFit: "contain" }}
                             />
                           ) : (
@@ -1059,6 +1063,7 @@ export default function BlogArticleView({
                             <img
                               src={typeof card.image === "string" ? card.image : card.image.url}
                               alt={card.title}
+                              loading="lazy"
                               style={{ width: "100%", height: "auto", marginBottom: 8, borderRadius: 4 }}
                             />
                           )}
@@ -1437,6 +1442,7 @@ export default function BlogArticleView({
               <img
                 src="/images/cta/lady_image.webp"
                 alt="Happy student learning online"
+                              loading="lazy"
                 onError={(e) => e.currentTarget.remove()}
               />
             </div>

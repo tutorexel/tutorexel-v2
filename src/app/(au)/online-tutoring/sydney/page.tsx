@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./sydney.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Sydney | Maths, English & Science | TutorExel",
-  description:
-    "Live online tutoring in Sydney for Years 2 to 10. NSW-aligned Maths, English, Science plus NAPLAN, OC, Selective and ICAS prep. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/online-tutoring/sydney" },
-};
+  description: "Live online tutoring in Sydney for Years 2 to 10. NSW-aligned Maths, English, Science plus NAPLAN, OC, Selective and ICAS prep. Book a free assessment.",
+  path: "/online-tutoring/sydney",
+  region: "au",
+});
 
 const jsonLd = [
   {

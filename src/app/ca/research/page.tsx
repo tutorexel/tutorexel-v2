@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import JsonLd from "@/components/seo/JsonLd";
 import { createBreadcrumbSchema } from "@/utils/schema";
 import CTA from "@/components/home/CTA";
 import "./research.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Canadian Tutoring Research and Reports | TutorExel",
-  description:
-    "Explore TutorExel's research on Canadian tutoring: demand, pricing, parent preferences, online learning and provincial tests. Read the full 2026 report today.",
-  alternates: { canonical: "https://www.tutorexel.com/ca/research" },
-};
+  description: "Explore TutorExel's research on Canadian tutoring: demand, pricing, parent preferences, online learning and provincial tests. Read the full 2026 report today.",
+  path: "/research",
+  region: "ca",
+});
 
 export default function CaResearchPage() {
   const breadcrumbSchema = createBreadcrumbSchema([

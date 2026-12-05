@@ -6,17 +6,14 @@ import { useParams, notFound } from "next/navigation";
 import RegionLink from "@/components/shared/RegionLink";
 import { useRegion } from "@/hooks/useRegion";
 import { useRegionalRouter } from "@/hooks/useRegionalRouter";
-import { subjectsData } from "@/data/subjectsData";
-import { getSubjectData } from "@/data/years";
 import Testimonials from "@/components/home/Testimonials";
 import CTA from "@/components/home/CTA";
 import BookTrialButton from "@/components/home/BookTrialButton";
 import { createCourseSchema, createBreadcrumbSchema } from "@/utils/schema";
 import { type RegionCode, getSubjectHref, getYearSlug, getSubjectSlug, getYearHubHref } from "@/utils/regionalLinks";
 import { getRegionConfig } from "@/data/regions";
-import { getSubjectCopy } from "@/data/copy/au-subject-copy";
 import InSubjectDetailView from "@/components/subjects/InSubjectDetailView";
-import { IN_SUBJECT_PAGES_DATA } from "@/data/in-subject-pages";
+import type { SubjectDetailData } from "@/data/subject-detail-props";
 import "@/app/subjects/[yearId]/[subjectId]/subject-detail.css";
 
 /* ------------------------------------------------------------------ */
@@ -218,27 +215,19 @@ function getYearLabel(yearId: string): string {
   return `Year ${yearNum}`;
 }
 
-export interface SubjectDetailViewProps {
+export interface SubjectDetailViewProps extends SubjectDetailData {
   region?: RegionCode;
 }
 
-export default function SubjectDetailView({ region }: SubjectDetailViewProps) {
+// The page passes in only this year's (or India class's) data from the server via
+// getSubjectDetailData, so the full curriculum datasets are not bundled for the browser.
+export default function SubjectDetailView({ region, yearData, learningOutcomes: outcomesBySubject, subjectCopy, inSubjectData }: SubjectDetailViewProps) {
   const params = useParams<{ yearId?: string; classId?: string; subjectId: string }>();
   const router = useRegionalRouter();
   const { getHref, region: currentRegion } = useRegion();
   const effectiveRegion = region || currentRegion || "au";
 
   if (effectiveRegion === "in") {
-    const rawLevel = params.classId || params.yearId || "";
-    const classNum = parseInt(rawLevel.replace(/^(year|grade|class)-/, ""), 10);
-    const classKey = `class-${classNum}`;
-    const subjectKey = (params.subjectId === "math" || params.subjectId === "maths")
-      ? "maths"
-      : params.subjectId === "science"
-      ? "science"
-      : "english";
-
-    const inSubjectData = IN_SUBJECT_PAGES_DATA[classKey]?.[subjectKey];
     if (!inSubjectData) {
       notFound();
     }
@@ -258,10 +247,7 @@ export default function SubjectDetailView({ region }: SubjectDetailViewProps) {
     subjectId === "math" || subjectId === "maths" ? "maths" : subjectId === "science" ? "science" : "english";
   const [activeSubject, setActiveSubject] = useState<"maths" | "english" | "science">(normSubjectId);
 
-  const auCopy = getSubjectCopy(effectiveRegion, normYearId, activeSubject);
-
-  // Get year data
-  const yearData = (subjectsData as Record<string, Record<string, unknown>>)[normYearId];
+  const auCopy = subjectCopy?.[activeSubject] ?? null;
 
   // Get subject data
   const data = yearData?.[activeSubject] as {
@@ -343,8 +329,7 @@ export default function SubjectDetailView({ region }: SubjectDetailViewProps) {
   const currentTermData = data[activeTerm];
 
   // Get learning outcomes from years.ts
-  const subjectDataFromYears = getSubjectData(normYearId, activeSubject);
-  const learningOutcomes = subjectDataFromYears?.learningOutcomes ?? [];
+  const learningOutcomes = outcomesBySubject?.[activeSubject] ?? [];
 
   // Explore More: other subjects in same year
   const otherSubjects = (["maths", "english", "science"] as const).filter(s => s !== activeSubject);

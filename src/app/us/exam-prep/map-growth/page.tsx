@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./map-growth.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "MAP Growth Test Prep Online | Grades 2 to 10 | TutorExel",
-  description:
-    "Online MAP Growth test prep for Grades 2 to 10. Live math and reading lessons, practice and progress reports that help RIT scores grow. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/us/exam-prep/map-growth" },
-};
+  description: "Online MAP Growth test prep for Grades 2 to 10. Live math and reading lessons, practice and progress reports that help RIT scores grow. Book a free assessment.",
+  path: "/exam-prep/map-growth",
+  region: "us",
+});
 
 const jsonLd = [
   {

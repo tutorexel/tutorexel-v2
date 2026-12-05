@@ -6,7 +6,7 @@
  * - Canada (ca) is at "/ca"
  * - New Zealand (nz) is at "/nz"
  */
-import { PAGE_AVAILABILITY } from "@/data/page-availability";
+import { PAGE_AVAILABILITY, getNearestAvailablePath } from "@/data/page-availability";
 
 export type RegionCode = "au" | "us" | "ca" | "nz" | "in";
 
@@ -136,12 +136,11 @@ export function getEquivalentRegionalUrl(
       .replace(/\/(grade|class)-(\d+)/i, "/year-$2");
   }
 
-  const homeUrl = target === "au" ? "/" : `/${target}`;
-
-  // Check against PAGE_AVAILABILITY
+  // Pages the target region doesn't have fall back to the closest parent it does
+  // have (e.g. an AU city page goes to the US online-tutoring hub), then home.
   const entry = PAGE_AVAILABILITY.find((p) => p.path === cleanPath);
   if (!entry || !entry.regions.includes(target)) {
-    return homeUrl;
+    cleanPath = getNearestAvailablePath(cleanPath, target);
   }
 
   // For Australia: root URL has no prefix

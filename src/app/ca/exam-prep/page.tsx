@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./exam-prep.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "EQAO, FSA, CEMC and Private School Test Prep Online | TutorExel",
-  description:
-    "Online exam prep for Grades 2 to 10: EQAO, B.C. FSA, gifted screening, CEMC math contests and private school tests. Mock tests and live tutoring. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/ca/exam-prep" },
-};
+  description: "Online exam prep for Grades 2 to 10: EQAO, B.C. FSA, gifted screening, CEMC math contests and private school tests. Mock tests and live tutoring. Book a free assessment.",
+  path: "/exam-prep",
+  region: "ca",
+});
 
 const jsonLd = [
   {
