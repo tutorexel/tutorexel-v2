@@ -86,7 +86,20 @@ function isPostInRegion(
   return false;
 }
 
-export async function fetchAllWordPressPosts(queryFilter: string = ''): Promise<WordPressRawPost[]> {
+/**
+ * Query string for the sitemap: only the fields the mapper needs for slug,
+ * region, dates, noindex and featured image. The full `_embed=1` response is
+ * about 2.6 MB per 100 posts, which is over the 2 MB Next.js fetch cache limit,
+ * so it was re-downloaded for every regional sitemap. This one is about a
+ * third of the size and caches normally.
+ */
+const SITEMAP_POST_QUERY =
+  '_embed=wp:featuredmedia,wp:term&_fields=id,slug,date,date_gmt,modified,modified_gmt,region,meta,featured_media,title,_links,_embedded';
+
+export async function fetchAllWordPressPosts(
+  queryFilter: string = '',
+  embedQuery: string = '_embed=1'
+): Promise<WordPressRawPost[]> {
   const baseUrl = getWpBaseUrl();
   if (!baseUrl) {
     return [];
@@ -98,7 +111,7 @@ export async function fetchAllWordPressPosts(queryFilter: string = ''): Promise<
 
   while (page <= totalPages) {
     const sep = queryFilter.includes('?') ? '&' : (queryFilter ? '&' : '?');
-    const url = `${baseUrl}/wp-json/wp/v2/posts${queryFilter ? (queryFilter.startsWith('?') ? queryFilter : `?${queryFilter}`) : '?'}${queryFilter ? '&' : ''}_embed=1&per_page=100&page=${page}`;
+    const url = `${baseUrl}/wp-json/wp/v2/posts${queryFilter ? (queryFilter.startsWith('?') ? queryFilter : `?${queryFilter}`) : '?'}${queryFilter ? '&' : ''}${embedQuery}&per_page=100&page=${page}`;
 
     try {
       const res = await fetch(url, {
@@ -243,7 +256,7 @@ export async function getWpAllSlugsForSitemap(): Promise<
   }>
 > {
   try {
-    const rawPosts = await fetchAllWordPressPosts();
+    const rawPosts = await fetchAllWordPressPosts('', SITEMAP_POST_QUERY);
     return rawPosts.map((wp) => {
       const mapped = mapWordPressPostToSanity(wp);
       return {

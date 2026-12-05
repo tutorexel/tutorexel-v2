@@ -182,6 +182,23 @@ export const PAGE_AVAILABILITY: PageAvailabilityConfig[] = [
   { path: "/online-tutoring/ludhiana", regions: ["in"], isMarketUnique: true },
 ];
 
+/**
+ * Closest page that exists for a region: the path itself if that region has
+ * it, otherwise the nearest parent that does (e.g. /exam-prep/naplan becomes
+ * /exam-prep for the US), falling back to "/" (the region home).
+ * Paths not listed in PAGE_AVAILABILITY are treated as unknown, so only their
+ * listed parents are considered.
+ */
+export function getNearestAvailablePath(rawPath: string, region: RegionCode): string {
+  let path = normalizeCleanPath(rawPath);
+  while (path !== "/") {
+    const entry = PAGE_AVAILABILITY.find((p) => p.path === path);
+    if (entry && entry.regions.includes(region)) return path;
+    path = path.slice(0, path.lastIndexOf("/")) || "/";
+  }
+  return "/";
+}
+
 export function getPageAvailability(rawPath: string): RegionCode[] {
   const cleanPath = normalizeCleanPath(rawPath);
   if (cleanPath.startsWith("/blog/") && cleanPath !== "/blog") {

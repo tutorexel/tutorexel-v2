@@ -19,18 +19,17 @@ export async function GET() {
     ...(isRegionPublic("in") ? [{ code: "in" as const, path: "/sitemap-in.xml" }] : []),
   ];
 
-  const sitemaps: SitemapIndexEntry[] = [];
+  // Regions are built in parallel; they share one cached WordPress fetch.
+  const built = await Promise.all(
+    regions.map(async (reg) => ({ reg, urls: await getRegionSitemapUrls(reg.code) }))
+  );
 
-  for (const reg of regions) {
-    const urls = await getRegionSitemapUrls(reg.code);
-    if (urls.length > 0) {
-      const lastmod = getMaxLastmod(urls);
-      sitemaps.push({
-        loc: `${SITEMAP_BASE_URL}${reg.path}`,
-        lastmod,
-      });
-    }
-  }
+  const sitemaps: SitemapIndexEntry[] = built
+    .filter(({ urls }) => urls.length > 0)
+    .map(({ reg, urls }) => ({
+      loc: `${SITEMAP_BASE_URL}${reg.path}`,
+      lastmod: getMaxLastmod(urls),
+    }));
 
   const xml = renderSitemapIndexXml(sitemaps);
   return new Response(xml, {
