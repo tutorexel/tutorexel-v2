@@ -33,7 +33,7 @@ export const IN_CO_CURRICULAR_COPY: MusicHubCopy = {
           href: "/free-trial",
         },
         image: {
-          src: "/images/co-curricular/piano-student.png",
+          src: "/images/co-curricular/piano-student.webp",
           alt: "Online piano lessons for Indian students with qualified teachers",
           width: 600,
           height: 400,

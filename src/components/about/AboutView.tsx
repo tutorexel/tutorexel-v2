@@ -53,13 +53,7 @@ const acaraPoints = [
   "Seamless support for students needing catch-up or extension",
 ];
 
-const heroAvatars = [
-  "https://i.pravatar.cc/100?img=32",
-  "https://i.pravatar.cc/100?img=12",
-  "https://i.pravatar.cc/100?img=59",
-  "https://i.pravatar.cc/100?img=25",
-  "https://i.pravatar.cc/100?img=47",
-];
+const heroAvatars = [1, 2, 3, 4, 5].map((n) => `/images/avatars/family-${n}.svg`);
 
 export default function AboutView({ region }: { region: RegionCode }) {
   const isAu = region === "au";
@@ -246,7 +240,7 @@ export default function AboutView({ region }: { region: RegionCode }) {
               <div className="about-hero__avatars">
                 {heroAvatars.map((src, i) => (
                   <div className="about-hero__avatar" key={i}>
-                    <img src={src} alt="Parent" />
+                    <img src={src} alt="" aria-hidden="true" width={48} height={48} loading="lazy" />
                   </div>
                 ))}
                 <div className="about-hero__avatar about-hero__avatar--count">

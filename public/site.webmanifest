@@ -1,0 +1,14 @@
+{
+  "name": "TutorExel Online Tutoring",
+  "short_name": "TutorExel",
+  "description": "Live online Maths, English and Science tutoring for school students.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF6B35",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

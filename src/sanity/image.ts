@@ -36,7 +36,7 @@ export function urlForImage(source: any) {
 export function getPostImageUrl(
   mainImage: any,
   imageUrl?: string,
-  fallback: string = '/images/blog/blog1.jpg'
+  fallback: string = '/images/blog/blog1.webp'
 ): string {
   if (typeof mainImage === 'string' && mainImage.length > 0) {
     return mainImage;

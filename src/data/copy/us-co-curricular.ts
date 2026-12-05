@@ -33,7 +33,7 @@ export const US_CO_CURRICULAR_COPY: MusicHubCopy = {
           href: "/co-curricular/piano",
         },
         image: {
-          src: "/images/co-curricular/piano-student.png",
+          src: "/images/co-curricular/piano-student.webp",
           alt: "Online piano lessons for U.S. students following the Trinity syllabus",
           width: 600,
           height: 400,

@@ -31,7 +31,14 @@ export default function Hero({ region }: HeroProps = {}) {
   return (
     <section className="hero">
       {/* Preload hero background image for faster LCP */}
-      <link rel="preload" as="image" href="/images/banner/bg-banner.webp" type="image/webp" />
+      <link
+        rel="preload"
+        as="image"
+        href="/images/banner/bg-banner-1200.webp"
+        imageSrcSet="/images/banner/bg-banner-1200.webp 1x, /images/banner/bg-banner.webp 2x"
+        type="image/webp"
+        fetchPriority="high"
+      />
       {/* Left decorative wave */}
       <div className="hero__decoration hero__decoration--wave">
         <Image src="/images/banner/vector-1.webp" alt="" className="decorative-wave-img" width={400} height={400} priority />
@@ -285,10 +292,10 @@ export default function Hero({ region }: HeroProps = {}) {
                 </div>
                 <div className="hero__social-proof">
                   <div className="hero__avatars">
-                    <div className="hero__avatar"><img src="https://i.pravatar.cc/40?img=1" alt="" aria-hidden="true" width={40} height={40} /></div>
-                    <div className="hero__avatar"><img src="https://i.pravatar.cc/40?img=2" alt="" aria-hidden="true" width={40} height={40} /></div>
-                    <div className="hero__avatar"><img src="https://i.pravatar.cc/40?img=3" alt="" aria-hidden="true" width={40} height={40} /></div>
-                    <div className="hero__avatar"><img src="https://i.pravatar.cc/40?img=4" alt="" aria-hidden="true" width={40} height={40} /></div>
+                    <div className="hero__avatar"><img src="/images/avatars/family-1.svg" alt="" aria-hidden="true" width={40} height={40} loading="lazy" /></div>
+                    <div className="hero__avatar"><img src="/images/avatars/family-2.svg" alt="" aria-hidden="true" width={40} height={40} loading="lazy" /></div>
+                    <div className="hero__avatar"><img src="/images/avatars/family-3.svg" alt="" aria-hidden="true" width={40} height={40} loading="lazy" /></div>
+                    <div className="hero__avatar"><img src="/images/avatars/family-4.svg" alt="" aria-hidden="true" width={40} height={40} loading="lazy" /></div>
                     <div className="hero__avatar hero__avatar--count"><span>+9k</span></div>
                   </div>
                 </div>
@@ -505,9 +512,9 @@ export default function Hero({ region }: HeroProps = {}) {
                       <Image src={card.iconSrc} alt="" aria-hidden="true" width={card.iconWidth} height={card.iconHeight} />
                     </div>
                     <div className="hero-card__content">
-                      <h3 className="hero-card__title">{card.title}</h3>
+                      <h2 className="hero-card__title">{card.title}</h2>
                       <p className="hero-card__subtitle">{card.subtitle}</p>
-                      <RegionLink href={card.href} region="in" className="hero-card__link" aria-label={card.ariaLabel}>
+                      <RegionLink href={card.href} region="in" className="hero-card__link" aria-label={`${card.linkText}: ${card.title}`}>
                         {card.linkText}
                       </RegionLink>
                     </div>
@@ -522,9 +529,9 @@ export default function Hero({ region }: HeroProps = {}) {
                       <Image src={card.iconSrc} alt="" aria-hidden="true" width={card.iconWidth} height={card.iconHeight} />
                     </div>
                     <div className="hero-card__content">
-                      <h3 className="hero-card__title">{card.title}</h3>
+                      <h2 className="hero-card__title">{card.title}</h2>
                       <p className="hero-card__subtitle">{card.subtitle}</p>
-                      <RegionLink href={card.href} region="us" className="hero-card__link" aria-label={card.ariaLabel}>
+                      <RegionLink href={card.href} region="us" className="hero-card__link" aria-label={`${card.linkText}: ${card.title}`}>
                         {card.linkText}
                       </RegionLink>
                     </div>
@@ -539,9 +546,9 @@ export default function Hero({ region }: HeroProps = {}) {
                       <Image src={card.iconSrc} alt="" aria-hidden="true" width={card.iconWidth} height={card.iconHeight} />
                     </div>
                     <div className="hero-card__content">
-                      <h3 className="hero-card__title">{card.title}</h3>
+                      <h2 className="hero-card__title">{card.title}</h2>
                       <p className="hero-card__subtitle">{card.subtitle}</p>
-                      <RegionLink href={card.href} region="nz" className="hero-card__link" aria-label={card.ariaLabel}>
+                      <RegionLink href={card.href} region="nz" className="hero-card__link" aria-label={`${card.linkText}: ${card.title}`}>
                         {card.linkText}
                       </RegionLink>
                     </div>
@@ -556,9 +563,9 @@ export default function Hero({ region }: HeroProps = {}) {
                       <Image src={card.iconSrc} alt="" aria-hidden="true" width={card.iconWidth} height={card.iconHeight} />
                     </div>
                     <div className="hero-card__content">
-                      <h3 className="hero-card__title">{card.title}</h3>
+                      <h2 className="hero-card__title">{card.title}</h2>
                       <p className="hero-card__subtitle">{card.subtitle}</p>
-                      <RegionLink href={card.href} region="ca" className="hero-card__link" aria-label={card.ariaLabel}>
+                      <RegionLink href={card.href} region="ca" className="hero-card__link" aria-label={`${card.linkText}: ${card.title}`}>
                         {card.linkText}
                       </RegionLink>
                     </div>
@@ -573,9 +580,9 @@ export default function Hero({ region }: HeroProps = {}) {
                     <Image src="/images/banner/icon-coaching.svg" alt="" aria-hidden="true" width={28} height={28} />
                   </div>
                   <div className="hero-card__content">
-                    <h3 className="hero-card__title">Live Online Tutoring</h3>
+                    <h2 className="hero-card__title">Live Online Tutoring</h2>
                     <p className="hero-card__subtitle">Maths, English and Science</p>
-                    <RegionLink href="/subjects" className="hero-card__link" aria-label="Learn more about our Maths, English, and Science subjects">See Subjects</RegionLink>
+                    <RegionLink href="/subjects" className="hero-card__link" aria-label="See Subjects: Live Online Tutoring">See Subjects</RegionLink>
                   </div>
                 </div>
 
@@ -585,9 +592,9 @@ export default function Hero({ region }: HeroProps = {}) {
                     <Image src="/images/banner/icon-music.svg" alt="" aria-hidden="true" width={25} height={25} />
                   </div>
                   <div className="hero-card__content">
-                    <h3 className="hero-card__title">Music Lessons</h3>
+                    <h2 className="hero-card__title">Music Lessons</h2>
                     <p className="hero-card__subtitle">Piano and Guitar</p>
-                    <RegionLink href="/co-curricular" className="hero-card__link" aria-label="Learn more about co-curricular Piano and Guitar programs">See Lessons</RegionLink>
+                    <RegionLink href="/co-curricular" className="hero-card__link" aria-label="See Lessons: Music Lessons">See Lessons</RegionLink>
                   </div>
                 </div>
 
@@ -597,9 +604,9 @@ export default function Hero({ region }: HeroProps = {}) {
                     <Image src="/images/banner/icon-calendar.svg" alt="" aria-hidden="true" width={27} height={27} />
                   </div>
                   <div className="hero-card__content">
-                    <h3 className="hero-card__title">Self-Paced Learning</h3>
+                    <h2 className="hero-card__title">Self-Paced Learning</h2>
                     <p className="hero-card__subtitle">eBooks, Worksheets, Mock Tests</p>
-                    <RegionLink href="/subscription" className="hero-card__link" aria-label="Learn more about self learning resources">Explore Resources</RegionLink>
+                    <RegionLink href="/subscription" className="hero-card__link" aria-label="Explore Resources: Self-Paced Learning">Explore Resources</RegionLink>
                   </div>
                 </div>
               </>
@@ -611,9 +618,9 @@ export default function Hero({ region }: HeroProps = {}) {
                     <Image src="/images/banner/icon-coaching.svg" alt="" aria-hidden="true" width={28} height={28} />
                   </div>
                   <div className="hero-card__content">
-                    <h3 className="hero-card__title">Live Online Coaching</h3>
+                    <h2 className="hero-card__title">Live Online Coaching</h2>
                     <p className="hero-card__subtitle">Mathematics, English, Science</p>
-                    <RegionLink href="/subjects" className="hero-card__link" aria-label="Learn more about our Maths, English, and Science subjects">Learn More</RegionLink>
+                    <RegionLink href="/subjects" className="hero-card__link" aria-label="Learn More: Live Online Coaching">Learn More</RegionLink>
                   </div>
                 </div>
 
@@ -623,9 +630,9 @@ export default function Hero({ region }: HeroProps = {}) {
                     <Image src="/images/banner/icon-music.svg" alt="" aria-hidden="true" width={25} height={25} />
                   </div>
                   <div className="hero-card__content">
-                    <h3 className="hero-card__title">Co-Curricular</h3>
+                    <h2 className="hero-card__title">Co-Curricular</h2>
                     <p className="hero-card__subtitle">Piano, Guitar</p>
-                    <RegionLink href="/co-curricular" className="hero-card__link" aria-label="Learn more about co-curricular Piano and Guitar programs">Learn More</RegionLink>
+                    <RegionLink href="/co-curricular" className="hero-card__link" aria-label="Learn More: Co-Curricular">Learn More</RegionLink>
                   </div>
                 </div>
 
@@ -635,9 +642,9 @@ export default function Hero({ region }: HeroProps = {}) {
                     <Image src="/images/banner/icon-calendar.svg" alt="" aria-hidden="true" width={27} height={27} />
                   </div>
                   <div className="hero-card__content">
-                    <h3 className="hero-card__title">Self Learning</h3>
+                    <h2 className="hero-card__title">Self Learning</h2>
                     <p className="hero-card__subtitle">eBooks, Worksheets & Mock Tests</p>
-                    <RegionLink href="/subscription" className="hero-card__link" aria-label="Learn more about self learning resources">Learn More</RegionLink>
+                    <RegionLink href="/subscription" className="hero-card__link" aria-label="Learn More: Self Learning">Learn More</RegionLink>
                   </div>
                 </div>
               </>
