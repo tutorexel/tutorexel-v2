@@ -34,8 +34,22 @@ const oldIdToSlug: Record<string, string> = {
 };
 
 // ─── Middleware ──────────────────────────────────────────────────────────────
+const CANONICAL_HOST = "www.tutorexel.com";
+
 export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
+
+  // One canonical origin: send the bare tutorexel.com domain to https://www.tutorexel.com in a
+  // single 301. Only that exact host matches, so localhost, previews and www are untouched.
+  // (http -> https is left to nginx, which knows the real scheme.)
+  const host = (request.headers.get("x-forwarded-host") || request.headers.get("host") || "")
+    .split(",")[0]
+    .trim()
+    .toLowerCase()
+    .replace(/:\d+$/, "");
+  if (host === "tutorexel.com") {
+    return NextResponse.redirect(`https://${CANONICAL_HOST}${pathname}${search}`, 301);
+  }
   const isPreview =
     process.env.IS_PREVIEW === "true" || process.env.VERCEL_ENV === "preview";
 

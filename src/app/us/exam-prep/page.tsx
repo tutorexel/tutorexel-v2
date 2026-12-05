@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./exam-prep.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "State Test, MAP, SHSAT and ISEE Prep Online | TutorExel",
-  description:
-    "Online exam prep for Grades 2 to 10: state tests, MAP Growth, gifted programs, SHSAT and ISEE. Mock tests and live tutoring. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/us/exam-prep" },
-};
+  description: "Online exam prep for Grades 2 to 10: state tests, MAP Growth, gifted programs, SHSAT and ISEE. Mock tests and live tutoring. Book a free assessment.",
+  path: "/exam-prep",
+  region: "us",
+});
 
 const jsonLd = [
   {

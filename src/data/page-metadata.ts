@@ -89,11 +89,11 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
     },
     "ca": {
       "title": "Contact TutorExel | Online Tutoring Canada | Free Trial",
-      "description": "Questions about online tutoring for your child in Grades 2 to 10? Contact TutorExel by form, email or WhatsApp and book a free trial class. We reply in 2 hours."
+      "description": "Questions about online tutoring for your child in Grades 2 to 10 in Canada? Contact TutorExel by form, email or WhatsApp and book a free trial class today."
     },
     "nz": {
       "title": "Contact TutorExel | Online Tutoring New Zealand | Free Trial",
-      "description": "Questions about online tutoring for your child in Years 2 to 10? Contact TutorExel by form, email or WhatsApp and book a free trial class. We reply in 2 hours."
+      "description": "Questions about online tutoring for your child in Years 2 to 10 in New Zealand? Contact TutorExel by form, email or WhatsApp and book a free trial class."
     },
     "in": {
       "title": "Contact TutorExel India | Support, Enquiries & WhatsApp",
@@ -320,20 +320,20 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
   },
   "/privacy": {
     "au": {
-      "title": "Privacy Policy | How TutorExel Protects Your Data",
-      "description": "How TutorExel collects, uses, stores and protects personal information of students, parents and guardians in Australia, the USA, Canada and New Zealand."
+      "title": "Privacy Policy Australia | TutorExel",
+      "description": "How TutorExel collects, uses and protects personal information of Australian students and parents under the Privacy Act 1988 and Australian Privacy Principles."
     },
     "us": {
-      "title": "Privacy Policy | How TutorExel Protects Your Data",
-      "description": "How TutorExel collects, uses, stores and protects personal information of students, parents and guardians in Australia, the USA, Canada and New Zealand."
+      "title": "Privacy Policy USA | TutorExel",
+      "description": "How TutorExel collects, uses, stores and protects the personal information of students, parents and guardians who use our online tutoring in the United States."
     },
     "ca": {
-      "title": "Privacy Policy | How TutorExel Protects Your Data",
-      "description": "How TutorExel collects, uses, stores and protects personal information of students, parents and guardians in Australia, the USA, Canada and New Zealand."
+      "title": "Privacy Policy Canada | TutorExel",
+      "description": "How TutorExel collects, uses and protects the personal information of Canadian students, parents and guardians, in line with PIPEDA and our privacy practices."
     },
     "nz": {
-      "title": "Privacy Policy | How TutorExel Protects Your Data",
-      "description": "How TutorExel collects, uses, stores and protects personal information of students, parents and guardians in Australia, the USA, Canada and New Zealand."
+      "title": "Privacy Policy New Zealand | TutorExel",
+      "description": "How TutorExel collects, uses and protects the personal information of New Zealand students and parents under the Privacy Act 2020 and its privacy principles."
     },
     "in": {
       "title": "Privacy Policy India | TutorExel Student Data Protection",
@@ -342,20 +342,20 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
   },
   "/terms": {
     "au": {
-      "title": "Terms & Conditions | TutorExel Online Tutoring",
-      "description": "Read the terms for using TutorExel online tutoring and music lessons in Australia, the USA, Canada and New Zealand, including payments and cancellations."
+      "title": "Terms and Conditions Australia | TutorExel",
+      "description": "The terms for using TutorExel online tutoring and music lessons in Australia, covering enrolment, monthly payments, cancellations and your consumer guarantees."
     },
     "us": {
-      "title": "Terms & Conditions | TutorExel Online Tutoring",
-      "description": "Read the terms for using TutorExel online tutoring and music lessons in Australia, the USA, Canada and New Zealand, including payments and cancellations."
+      "title": "Terms and Conditions USA | TutorExel",
+      "description": "The terms for using TutorExel online tutoring and music lessons in the United States, covering enrollment, monthly payments in USD and cancellations."
     },
     "ca": {
-      "title": "Terms & Conditions | TutorExel Online Tutoring",
-      "description": "Read the terms for using TutorExel online tutoring and music lessons in Australia, the USA, Canada and New Zealand, including payments and cancellations."
+      "title": "Terms and Conditions Canada | TutorExel",
+      "description": "The terms for using TutorExel online tutoring and music lessons in Canada, covering enrollment, monthly payments in CAD, class scheduling and cancellations."
     },
     "nz": {
-      "title": "Terms & Conditions | TutorExel Online Tutoring",
-      "description": "Read the terms for using TutorExel online tutoring and music lessons in Australia, the USA, Canada and New Zealand, including payments and cancellations."
+      "title": "Terms and Conditions New Zealand | TutorExel",
+      "description": "The terms for using TutorExel online tutoring and music lessons in New Zealand, covering enrolment, monthly payments in NZD, cancellations and consumer rights."
     },
     "in": {
       "title": "Terms and Conditions India | TutorExel Online Tutoring",
@@ -364,20 +364,20 @@ export const PAGE_META_REGISTRY: Record<string, Partial<Record<RegionCode, PageM
   },
   "/refund": {
     "au": {
-      "title": "Refund & Cancellation Policy | TutorExel",
-      "description": "How cancellations, rescheduling and refunds work at TutorExel online tutoring, with clear rules for monthly plans, music lessons and exam preparation programmes."
+      "title": "Refund and Cancellation Policy Australia | TutorExel",
+      "description": "How cancellations, rescheduling and refunds work for TutorExel monthly plans, music lessons and exam preparation in Australia, with all payments made in AUD."
     },
     "us": {
-      "title": "Refund & Cancellation Policy | TutorExel",
-      "description": "How cancellations, rescheduling and refunds work at TutorExel online tutoring, with clear rules for monthly plans, music lessons and exam preparation programmes."
+      "title": "Refund and Cancellation Policy USA | TutorExel",
+      "description": "How cancellations, rescheduling and refunds work for TutorExel monthly plans, music lessons and test prep in the United States, with all payments made in USD."
     },
     "ca": {
-      "title": "Refund & Cancellation Policy | TutorExel",
-      "description": "How cancellations, rescheduling and refunds work at TutorExel online tutoring, with clear rules for monthly plans, music lessons and exam preparation programmes."
+      "title": "Refund and Cancellation Policy Canada | TutorExel",
+      "description": "How cancellations, rescheduling and refunds work for TutorExel monthly plans, music lessons and test prep in Canada, with all payments made in Canadian dollars."
     },
     "nz": {
-      "title": "Refund & Cancellation Policy | TutorExel",
-      "description": "How cancellations, rescheduling and refunds work at TutorExel online tutoring, with clear rules for monthly plans, music lessons and exam preparation programmes."
+      "title": "Refund and Cancellation Policy NZ | TutorExel",
+      "description": "How cancellations, rescheduling and refunds work for TutorExel monthly plans, music lessons and exam preparation in New Zealand, with payments made in NZD."
     },
     "in": {
       "title": "Refund and Cancellation Policy India | TutorExel Tuition",

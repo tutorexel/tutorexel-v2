@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./eqao.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "EQAO Test Prep Online Ontario | Grades 3, 6 and 9 | TutorExel",
-  description:
-    "Online EQAO test prep for Ontario students in Grades 3, 6 and 9. Curriculum-aligned reading, writing and math lessons with mock tests. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/ca/exam-prep/eqao" },
-};
+  description: "Online EQAO test prep for Ontario students in Grades 3, 6 and 9. Curriculum-aligned reading, writing and math lessons with mock tests. Book a free assessment.",
+  path: "/exam-prep/eqao",
+  region: "ca",
+});
 
 const jsonLd = [
   {

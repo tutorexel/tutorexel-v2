@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import { notFound } from "next/navigation";
 import NzYearLandingView from "@/components/subjects/NzYearLandingView";
 import { NZ_YEAR_PAGES_DATA } from "@/data/nz-year-pages";
@@ -21,13 +22,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {};
   }
 
-  return {
+  return buildMetadata({
     title: yearData.meta.title,
     description: yearData.meta.description,
-    alternates: {
-      canonical: yearData.meta.canonical,
-    },
-  };
+    path: `/subjects/${yearId}`,
+    region: "nz",
+  });
 }
 
 export default async function NzYearLandingPage({ params }: Props) {

@@ -138,7 +138,8 @@ export const PAGE_AVAILABILITY: PageAvailabilityConfig[] = [
   // Canadian Pages
   { path: "/exam-prep/eqao", regions: ["ca"], isMarketUnique: true },
   { path: "/exam-prep/osslt", regions: ["ca"], isMarketUnique: true },
-  { path: "/exam-prep/pat", regions: ["ca", "nz"] },
+  // CA PAT (Alberta Provincial Achievement Tests) and NZ PAT (Progressive Achievement Tests) are different exams
+  { path: "/exam-prep/pat", regions: ["ca", "nz"], isMarketUnique: true },
   { path: "/exam-prep/fsa", regions: ["ca"], isMarketUnique: true },
   { path: "/exam-prep/gifted", regions: ["ca"], isMarketUnique: true },
   { path: "/online-tutoring/toronto", regions: ["ca"], isMarketUnique: true },

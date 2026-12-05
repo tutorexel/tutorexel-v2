@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./caaspp.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "CAASPP Test Prep Online CA | Grades 3 to 8 | TutorExel",
-  description:
-    "Online CAASPP test prep for California students in Grades 3 to 8. Smarter Balanced math and ELA lessons, practice and mock tests. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/us/exam-prep/caaspp" },
-};
+  description: "Online CAASPP test prep for California students in Grades 3 to 8. Smarter Balanced math and ELA lessons, practice and mock tests. Book a free assessment.",
+  path: "/exam-prep/caaspp",
+  region: "us",
+});
 
 const jsonLd = [
   {

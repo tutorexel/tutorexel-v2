@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./edmonton.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Edmonton | Math, English & Science | TutorExel",
-  description:
-    "Live online tutoring for Edmonton students in Grades 2 to 10. Math, English and science aligned to the Alberta Programs of Study, plus Alberta PATs and Gifted Testing prep. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/ca/online-tutoring/edmonton" },
-};
+  description: "Live online tutoring for Edmonton students in Grades 2 to 10. Math, English and science aligned to the Alberta Programs of Study, plus Alberta PATs and Gifted Testing prep. Book a free assessment.",
+  path: "/online-tutoring/edmonton",
+  region: "ca",
+});
 
 const jsonLd = [
   {

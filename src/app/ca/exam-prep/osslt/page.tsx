@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./osslt.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "OSSLT Test Prep Online Ontario | Grade 9 and 10 | TutorExel",
-  description:
-    "Online OSSLT prep for Ontario students in Grades 9 and 10. Reading and writing practice for the literacy requirement. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/ca/exam-prep/osslt" },
-};
+  description: "Online OSSLT prep for Ontario students in Grades 9 and 10. Reading and writing practice for the literacy requirement. Book a free assessment.",
+  path: "/exam-prep/osslt",
+  region: "ca",
+});
 
 const jsonLd = [
   {

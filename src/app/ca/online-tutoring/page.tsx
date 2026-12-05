@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./online-tutoring.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Canada by City | TutorExel",
-  description:
-    "Live online math, English and science tutoring for Grades 2 to 10 across Toronto, Ottawa, Mississauga, Brampton, Vancouver, Calgary and Edmonton. Book a trial.",
-  alternates: { canonical: "https://www.tutorexel.com/ca/online-tutoring" },
-};
+  description: "Live online math, English and science tutoring for Grades 2 to 10 across Toronto, Ottawa, Mississauga, Brampton, Vancouver, Calgary and Edmonton. Book a trial.",
+  path: "/online-tutoring",
+  region: "ca",
+});
 
 const jsonLd = [
   {

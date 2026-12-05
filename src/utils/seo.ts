@@ -148,6 +148,79 @@ export function getRegionalAlternates(
   };
 }
 
+const BRAND_SUFFIX = " | TutorExel";
+export const MAX_TITLE_LENGTH = 60;
+export const MAX_DESCRIPTION_LENGTH = 160;
+
+function cleanMetaText(text?: string | null): string {
+  return (text || "")
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&#0?39;|&rsquo;|&lsquo;/g, "'")
+    .replace(/&quot;|&ldquo;|&rdquo;/g, '"')
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/**
+ * Keeps titles within the length search engines display. When a title runs
+ * over, the " | TutorExel" brand suffix is dropped first, since Google shows
+ * the site name separately.
+ */
+export function fitTitle(title: string, max = MAX_TITLE_LENGTH): string {
+  const clean = cleanMetaText(title);
+  if (clean.length <= max) return clean;
+  if (clean.endsWith(BRAND_SUFFIX)) {
+    return clean.slice(0, -BRAND_SUFFIX.length).trim();
+  }
+  return clean;
+}
+
+/** Trims a description to the display limit at a word boundary. */
+export function fitDescription(text?: string | null, max = MAX_DESCRIPTION_LENGTH): string {
+  const clean = cleanMetaText(text);
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max - 1);
+  const lastSpace = cut.lastIndexOf(" ");
+  const base = (lastSpace > max * 0.6 ? cut.slice(0, lastSpace) : cut).replace(/[\s,;:.\-]+$/, "");
+  return `${base}\u2026`;
+}
+
+/** Title for a CMS blog post: the post's SEO title if set, else "<title> | TutorExel", kept within 60 characters. */
+export function blogMetaTitle(post: { metaTitle?: string | null; title?: string | null }): string {
+  const custom = cleanMetaText(post.metaTitle);
+  if (custom) return fitTitle(custom);
+  return fitTitle(`${cleanMetaText(post.title)}${BRAND_SUFFIX}`);
+}
+
+/** Description for a CMS blog post, kept within 160 characters. */
+export function blogMetaDescription(post: {
+  metaDescription?: string | null;
+  dek?: string | null;
+  excerpt?: string | null;
+}): string {
+  return fitDescription(post.metaDescription || post.dek || post.excerpt || "");
+}
+
+/** 1200x630 share images. US and Canada say "Grades", India says "Classes". */
+export const OG_IMAGE_BY_REGION: Record<Region, string> = {
+  au: "/images/og-default.jpg",
+  nz: "/images/og-default.jpg",
+  us: "/images/og-default-grades.jpg",
+  ca: "/images/og-default-grades.jpg",
+  in: "/images/og-default-in.jpg",
+};
+
+export const SITE_ICONS: Metadata["icons"] = {
+  icon: [
+    { url: "/favicon.ico", sizes: "any" },
+    { url: "/icon-32.png", type: "image/png", sizes: "32x32" },
+    { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+  ],
+  apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+};
+
 export interface BuildMetadataOptions {
   title?: string;
   description?: string;
@@ -193,11 +266,12 @@ export function buildMetadata({
   customAvailableRegions,
 }: BuildMetadataOptions): Metadata {
   const metaItem = getPageMetadataItem(path, region);
-  const finalTitle = title || metaItem?.title || "TutorExel";
-  const finalDescription = description || metaItem?.description || "";
+  const finalTitle = fitTitle(title || metaItem?.title || "TutorExel");
+  const finalDescription = fitDescription(description || metaItem?.description || "");
   const alternates = getRegionalAlternates(path, region, customAvailableRegions);
   const locale = REGION_LOCALE_MAP[region];
   const url = alternates.canonical;
+  const ogImage = OG_IMAGE_BY_REGION[region] || OG_IMAGE_BY_REGION.au;
 
   const metadata: Metadata = {
     metadataBase: new URL(BASE_URL),
@@ -213,9 +287,10 @@ export function buildMetadata({
       type: "website",
       images: [
         {
-          url: "/images/banner/og-image.webp",
+          url: ogImage,
           width: 1200,
           height: 630,
+          type: "image/jpeg",
           alt:
             ogImageAlt ||
             (region === "in"
@@ -228,8 +303,10 @@ export function buildMetadata({
       card: "summary_large_image",
       title: finalTitle,
       description: finalDescription,
-      images: ["/images/banner/og-image.webp"],
+      images: [ogImage],
     },
+    icons: SITE_ICONS,
+    manifest: "/site.webmanifest",
   };
 
   const normalized = normalizePath(path);

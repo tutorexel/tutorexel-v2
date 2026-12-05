@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./staar.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "STAAR Test Prep Online Texas | Grades 3 to 8 | TutorExel",
-  description:
-    "Online STAAR test prep for Texas students in Grades 3 to 8. TEKS-aligned math and reading lessons, practice tests and mock tests. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/us/exam-prep/staar" },
-};
+  description: "Online STAAR test prep for Texas students in Grades 3 to 8. TEKS-aligned math and reading lessons, practice tests and mock tests. Book a free assessment.",
+  path: "/exam-prep/staar",
+  region: "us",
+});
 
 const jsonLd = [
   {

@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./icas.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "ICAS Preparation Online NZ | Years 2 to 10 | TutorExel",
-  description:
-    "Online ICAS preparation for New Zealand students in Years 2 to 10. Live maths, English and science lessons with practice papers. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/nz/exam-prep/icas" },
-};
+  description: "Online ICAS preparation for New Zealand students in Years 2 to 10. Live maths, English and science lessons with practice papers. Book a free assessment.",
+  path: "/exam-prep/icas",
+  region: "nz",
+});
 
 const jsonLd = [
   {

@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./e-asttle.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "e-asTTle Preparation Online NZ | Years 2 to 10 | TutorExel",
-  description:
-    "Online e-asTTle preparation for Years 2 to 10. Reading, writing and maths tutoring matched to the NZ Curriculum levels. Book a free assessment today.",
-  alternates: { canonical: "https://www.tutorexel.com/nz/exam-prep/e-asttle" },
-};
+  description: "Online e-asTTle preparation for Years 2 to 10. Reading, writing and maths tutoring matched to the NZ Curriculum levels. Book a free assessment today.",
+  path: "/exam-prep/e-asttle",
+  region: "nz",
+});
 
 const jsonLd = [
   {

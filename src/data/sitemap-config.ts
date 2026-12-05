@@ -3,6 +3,7 @@ import { isRegionPublic } from "@/data/regions";
 import { REGION_LOCALE_MAP, type Region } from "@/utils/seo";
 import { getAllSlugsForSitemap } from "@/lib/blog-data";
 import { safeRedisGet } from "@/lib/admin-redis";
+import { buildBlogLanguages } from "@/lib/blog-alternates";
 
 export const STATIC_LAST_MODIFIED = "2026-10-13T00:00:00+10:00";
 export const SITEMAP_BASE_URL = "https://www.tutorexel.com";
@@ -154,6 +155,12 @@ export async function getRegionSitemapUrls(region: RegionCode): Promise<SitemapU
 
   try {
     const sanityPosts = await getAllSlugsForSitemap();
+    const publishedBlogKeys = new Set<string>();
+    for (const post of sanityPosts) {
+      if (!post.slug || post.noindex) continue;
+      const r = (post.region?.toLowerCase() || "au");
+      publishedBlogKeys.add(`${["au", "us", "ca", "nz", "in"].includes(r) ? r : "au"}:${post.slug}`);
+    }
     const validPosts = sanityPosts.filter((post) => {
       if (!post.slug) return false;
       if (post.noindex) return false;
@@ -196,11 +203,7 @@ export async function getRegionSitemapUrls(region: RegionCode): Promise<SitemapU
         }
       }
 
-      const locale = REGION_LOCALE_MAP[region as Region];
-      const alternates: Record<string, string> = {
-        [locale]: postUrl,
-        "x-default": postUrl,
-      };
+      const alternates = buildBlogLanguages(post.slug, region as Region, publishedBlogKeys);
 
       const images: string[] = [];
       if (post.imageUrl) {

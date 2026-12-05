@@ -3,6 +3,7 @@ import path from "path";
 
 const nextConfig: NextConfig = {
   devIndicators: false,
+  poweredByHeader: false,
   skipTrailingSlashRedirect: true,
   turbopack: {
     root: path.resolve(__dirname),
@@ -13,10 +14,6 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/webp"],
     remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "i.pravatar.cc",
-      },
       {
         protocol: "https",
         hostname: "images.unsplash.com",
@@ -158,7 +155,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/ca/year-:year",
-        destination: "/ca/grade-:year",
+        destination: "/ca/subjects/grade-:year",
         permanent: true,
       },
 
@@ -225,7 +222,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/us/year-:year",
-        destination: "/us/grade-:year",
+        destination: "/us/subjects/grade-:year",
         permanent: true,
       },
       // India Year & Grade redirects to Class

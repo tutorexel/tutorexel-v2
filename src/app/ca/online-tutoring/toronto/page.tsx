@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./toronto.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Toronto | Math, English & Science | TutorExel",
-  description:
-    "Live online tutoring for Toronto students in Grades 2 to 10. Math, English and science aligned to the Ontario curriculum, plus EQAO, OSSLT and Gifted Testing prep. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/ca/online-tutoring/toronto" },
-};
+  description: "Live online tutoring for Toronto students in Grades 2 to 10. Math, English and science aligned to the Ontario curriculum, plus EQAO, OSSLT and Gifted Testing prep. Book a free assessment.",
+  path: "/online-tutoring/toronto",
+  region: "ca",
+});
 
 const jsonLd = [
   {

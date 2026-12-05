@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./auckland.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Auckland, NZ | TutorExel",
-  description:
-    "Online tutoring in Auckland. Live maths, English and science for Years 2 to 10 with PAT and ICAS prep. Small groups or 1-on-1. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/nz/online-tutoring/auckland" },
-};
+  description: "Online tutoring in Auckland. Live maths, English and science for Years 2 to 10 with PAT and ICAS prep. Small groups or 1-on-1. Book a free assessment.",
+  path: "/online-tutoring/auckland",
+  region: "nz",
+});
 
 const jsonLd = [
   {

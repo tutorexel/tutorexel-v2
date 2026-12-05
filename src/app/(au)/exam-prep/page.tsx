@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./exam-prep.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "NAPLAN, ICAS, OC and Selective Test Prep Online | TutorExel",
-  description:
-    "Online exam prep for Years 2 to 10: NAPLAN, ICAS, OC, selective high school and scholarship tests. Mock tests and live tutoring. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/exam-prep" },
-};
+  description: "Online exam prep for Years 2 to 10: NAPLAN, ICAS, OC, selective high school and scholarship tests. Mock tests and live tutoring. Book a free assessment.",
+  path: "/exam-prep",
+  region: "au",
+});
 
 const jsonLd = [
   {

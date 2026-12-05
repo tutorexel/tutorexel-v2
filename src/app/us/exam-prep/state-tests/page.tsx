@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./state-tests.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "State Test Prep Online | Grades 3 to 8 | TutorExel",
-  description:
-    "Online state test prep for Grades 3 to 8. Live math and English lessons, practice tests and mock tests that match your state standards. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/us/exam-prep/state-tests" },
-};
+  description: "Online state test prep for Grades 3 to 8. Live math and English lessons, practice tests and mock tests that match your state standards. Book a free assessment.",
+  path: "/exam-prep/state-tests",
+  region: "us",
+});
 
 const jsonLd = [
   {

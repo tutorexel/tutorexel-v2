@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./oc-test.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "OC Test Preparation Online NSW | Year 4 | TutorExel",
-  description:
-    "Online Opportunity Class test preparation for NSW Year 4 students. Reading, mathematical reasoning and thinking skills with mock tests. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/exam-prep/oc-test" },
-};
+  description: "Online Opportunity Class test preparation for NSW Year 4 students. Reading, mathematical reasoning and thinking skills with mock tests. Book a free assessment.",
+  path: "/exam-prep/oc-test",
+  region: "au",
+});
 
 const jsonLd = [
   {

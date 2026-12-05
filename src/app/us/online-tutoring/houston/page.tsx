@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./houston.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Houston, TX | TutorExel",
-  description:
-    "Online tutoring in Houston, TX. Live math, English and science for Grades 2 to 10 with state test prep. Small groups or 1-on-1. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/us/online-tutoring/houston" },
-};
+  description: "Online tutoring in Houston, TX. Live math, English and science for Grades 2 to 10 with state test prep. Small groups or 1-on-1. Book a free assessment.",
+  path: "/online-tutoring/houston",
+  region: "us",
+});
 
 const jsonLd = [
   {

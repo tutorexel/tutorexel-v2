@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./fast.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "FAST Test Prep Online Florida | Grades 3 to 10 | TutorExel",
-  description:
-    "Online FAST test prep for Florida students in Grades 3 to 10. B.E.S.T. aligned reading and math lessons, practice and mock tests. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/us/exam-prep/fast" },
-};
+  description: "Online FAST test prep for Florida students in Grades 3 to 10. B.E.S.T. aligned reading and math lessons, practice and mock tests. Book a free assessment.",
+  path: "/exam-prep/fast",
+  region: "us",
+});
 
 const jsonLd = [
   {

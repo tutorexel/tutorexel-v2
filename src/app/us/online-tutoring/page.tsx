@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./online-tutoring.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in the USA by City | TutorExel",
-  description:
-    "Live online math, English and science tutoring for Grades 2 to 10 in New York, Los Angeles, Chicago, Houston, Miami and more. Book a free assessment today.",
-  alternates: { canonical: "https://www.tutorexel.com/us/online-tutoring" },
-};
+  description: "Live online math, English and science tutoring for Grades 2 to 10 in New York, Los Angeles, Chicago, Houston, Miami and more. Book a free assessment today.",
+  path: "/online-tutoring",
+  region: "us",
+});
 
 const jsonLd = [
   {

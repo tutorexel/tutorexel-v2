@@ -1,16 +1,17 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { buildMetadata } from "@/utils/seo";
 import Link from "next/link";
 
 import ExamPrepInteractions from "@/components/exam-prep/ExamPrepInteractions";
 import "./melbourne.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildMetadata({
   title: "Online Tutoring in Melbourne | Maths, English & Science | TutorExel",
-  description:
-    "Live online tutoring for Melbourne students in Years 2 to 10. Maths, English and science aligned to the Victorian Curriculum, plus NAPLAN, Selective Test, Scholarship Tests and ICAS prep. Book a free assessment.",
-  alternates: { canonical: "https://www.tutorexel.com/online-tutoring/melbourne" },
-};
+  description: "Live online tutoring for Melbourne students in Years 2 to 10. Maths, English and science aligned to the Victorian Curriculum, plus NAPLAN, Selective Test, Scholarship Tests and ICAS prep. Book a free assessment.",
+  path: "/online-tutoring/melbourne",
+  region: "au",
+});
 
 const jsonLd = [
   {
