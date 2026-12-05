@@ -1,9 +1,6 @@
-"use client";
-
 import RegionLink from '@/components/shared/RegionLink';
 import Image from 'next/image';
-import { usePathname } from 'next/navigation';
-import { getCurrentRegion, getSubjectHref, getYearHubHref } from '@/utils/regionalLinks';
+import { getSubjectHref, getYearHubHref } from '@/utils/regionalLinks';
 import { REGIONS_CONFIG, type RegionCode } from '@/data/regions';
 import { AU_HOME_COPY } from '@/data/copy/au-home';
 import { CA_HOME_COPY } from '@/data/copy/ca-home';
@@ -16,9 +13,10 @@ interface YearLevelsProps {
   region?: RegionCode;
 }
 
-export default function YearLevels({ region }: YearLevelsProps) {
-  const pathname = usePathname() || '';
-  const currentRegion = region || getCurrentRegion(pathname);
+// Server component: the page passes its region, so only that region's copy is rendered
+// and none of it ships to the browser as JavaScript.
+export default function YearLevels({ region = 'au' }: YearLevelsProps) {
+  const currentRegion = region;
   const config = REGIONS_CONFIG[currentRegion] || REGIONS_CONFIG.au;
   const isAu = currentRegion === 'au';
   const isCa = currentRegion === 'ca';

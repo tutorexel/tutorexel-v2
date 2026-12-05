@@ -1,10 +1,6 @@
-"use client";
-
 import Image from 'next/image';
 import RegionLink from '@/components/shared/RegionLink';
-import { usePathname } from 'next/navigation';
 import { REGIONS, type RegionCode } from '@/data/regions';
-import { getCurrentRegion } from '@/utils/regionalLinks';
 import { AU_HOME_COPY } from '@/data/copy/au-home';
 import { CA_HOME_COPY } from '@/data/copy/ca-home';
 import { NZ_HOME_COPY } from '@/data/copy/nz-home';
@@ -18,9 +14,11 @@ interface HeroProps {
   region?: RegionCode;
 }
 
-export default function Hero({ region }: HeroProps = {}) {
-  const pathname = usePathname() || '';
-  const currentRegionCode = region || getCurrentRegion(pathname);
+// Server component: each regional homepage passes its region, so only that
+// region's markup is rendered and none of the five regions' copy ships as JS.
+// Interactive pieces (RegionLink, BookTrialButton) remain small client islands.
+export default function Hero({ region = 'au' }: HeroProps = {}) {
+  const currentRegionCode = region;
   const currentRegion = REGIONS.find((r) => r.code === currentRegionCode) || REGIONS[0];
   const isAu = currentRegionCode === 'au';
   const isCa = currentRegionCode === 'ca';

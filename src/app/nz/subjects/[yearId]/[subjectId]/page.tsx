@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import SubjectDetailView from "@/components/subjects/SubjectDetailView";
+import { getSubjectDetailData } from "@/data/subject-detail-props";
 import { subjectsData } from "@/data/subjectsData";
 import { getAllSubjectParams } from "@/data/years";
 
@@ -21,6 +22,6 @@ export default async function NzSubjectDetailPage({ params }: Props) {
   if (!yearData || !yearData[subjectId]) {
     notFound();
   }
-  return <SubjectDetailView region="nz" />;
+  return <SubjectDetailView region="nz" {...getSubjectDetailData("nz", yearId, subjectId)} />;
 }
 

@@ -1,8 +1,4 @@
-"use client";
-
 import Image from 'next/image';
-import { usePathname } from 'next/navigation';
-import { getCurrentRegion } from '@/utils/regionalLinks';
 import { REGIONS_CONFIG, type RegionCode } from '@/data/regions';
 import { AU_HOME_COPY } from '@/data/copy/au-home';
 import { CA_HOME_COPY } from '@/data/copy/ca-home';
@@ -24,16 +20,19 @@ interface CTAProps {
   title?: string;
   description?: string;
   buttonText?: string;
+  /** Set by the regional homepages to use their homepage CTA copy. */
+  isHome?: boolean;
 }
 
-export default function CTA({ region, title, description, buttonText }: CTAProps) {
-  const pathname = usePathname() || '';
-  const currentRegion = region || getCurrentRegion(pathname);
+// Hook-free: from a server page only the chosen region's copy is rendered and none of it
+// ships as JavaScript. Homepages pass `isHome` instead of the component reading the URL.
+export default function CTA({ region = 'au', title, description, buttonText, isHome = false }: CTAProps) {
+  const currentRegion = region;
   const config = REGIONS_CONFIG[currentRegion] || REGIONS_CONFIG.au;
-  const isAuHome = currentRegion === 'au' && (pathname === '/' || pathname === '');
-  const isCaHome = currentRegion === 'ca' && (pathname === '/ca' || pathname === '/ca/');
-  const isNzHome = currentRegion === 'nz' && (pathname === '/nz' || pathname === '/nz/');
-  const isUsHome = currentRegion === 'us' && (pathname === '/us' || pathname === '/us/');
+  const isAuHome = isHome && currentRegion === 'au';
+  const isCaHome = isHome && currentRegion === 'ca';
+  const isNzHome = isHome && currentRegion === 'nz';
+  const isUsHome = isHome && currentRegion === 'us';
   const isIn = currentRegion === 'in';
 
   const resolvedTitle = title || (isIn

@@ -9,7 +9,10 @@ import Analytics from "@/components/layout/Analytics";
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
+  // 400-700 cover almost all text. 300 and 800 were used in a handful of
+  // places and are left out so every page preloads 4 font files instead of 6;
+  // those spots render at the nearest loaded weight (400 / 700).
+  weight: ["400", "500", "600", "700"],
   variable: "--font-poppins",
   display: "swap",
 });
