@@ -247,9 +247,9 @@ export default function CountrySwitcher() {
         onClick={() => setIsOpen((prev) => !prev)}
         aria-haspopup="listbox"
         aria-expanded={isOpen}
-        aria-label={`Select Country (Currently ${activeCountry.name})`}
+        aria-label={`${activeCountry.code.toUpperCase()}: change country (currently ${activeCountry.name})`}
       >
-        <span className="country-switcher__flag-wrapper">{activeCountry.flag}</span>
+        <span className="country-switcher__flag-wrapper" aria-hidden="true">{activeCountry.flag}</span>
         <span className="country-switcher__code">{activeCountry.code.toUpperCase()}</span>
         <span className={`country-switcher__chevron ${isOpen ? "country-switcher__chevron--open" : ""}`} aria-hidden="true">
           <svg width="10" height="6" viewBox="0 0 10 6" fill="none">

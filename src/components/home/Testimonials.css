@@ -175,10 +175,11 @@
 .testimonials__dots {
   display: flex;
   justify-content: center;
-  gap: 10px;
+  gap: 14px;
 }
 
 .dot {
+  position: relative;
   width: 10px;
   height: 10px;
   border-radius: 50%;
@@ -187,6 +188,13 @@
   cursor: pointer;
   transition: all 0.3s ease;
   padding: 0;
+}
+
+/* Invisible 24px hit area so the dots meet the minimum touch-target size */
+.dot::before {
+  content: '';
+  position: absolute;
+  inset: -7px;
 }
 
 .dot:hover {

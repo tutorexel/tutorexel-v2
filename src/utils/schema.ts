@@ -68,6 +68,19 @@ export function createFaqSchema(
   };
 }
 
+/**
+ * A named writer is marked up as a Person working for TutorExel, which is a
+ * stronger authorship signal than the organisation alone. Brand bylines such
+ * as "TutorExel Team" stay as the Organization.
+ */
+function blogAuthorSchema(author?: string): Record<string, unknown> {
+  const name = (author || "").trim();
+  if (!name || /tutorexel/i.test(name)) {
+    return { "@type": "Organization", name: name || "TutorExel", url: "https://www.tutorexel.com" };
+  }
+  return { "@type": "Person", name, worksFor: orgRef };
+}
+
 export function createBlogPostingSchema(post: {
   title: string;
   excerpt?: string;
@@ -92,11 +105,7 @@ export function createBlogPostingSchema(post: {
     datePublished: post.datePublished,
     dateModified: post.dateModified || post.datePublished,
     inLanguage,
-    author: {
-      "@type": "Organization",
-      name: post.author || "TutorExel",
-      url: "https://www.tutorexel.com",
-    },
+    author: blogAuthorSchema(post.author),
     publisher: orgRef,
     mainEntityOfPage: {
       "@type": "WebPage",
@@ -256,5 +265,38 @@ export function createWebPageSchema(
     name,
     description,
     url,
+  };
+}
+
+/**
+ * Blog schema for a regional Learning Hub listing page, with the most recent
+ * posts as BlogPosting stubs so crawlers and AI assistants can see what the
+ * hub covers without rendering the client list.
+ */
+export function createBlogSchema(
+  posts: Array<{ title?: string; slug?: string; publishedAt?: string; excerpt?: string }>,
+  region: RegionCode = "au"
+): Record<string, unknown> {
+  const prefix = region === "au" ? "" : `/${region}`;
+  const hubUrl = `https://www.tutorexel.com${prefix}/blog`;
+  const inLanguage = REGION_LOCALE_MAP[region as SeoRegion] || "en-AU";
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "@id": `${hubUrl}#blog`,
+    name: "TutorExel Learning Hub",
+    url: hubUrl,
+    inLanguage,
+    publisher: orgRef,
+    blogPost: posts
+      .filter((p) => p.title && p.slug)
+      .slice(0, 20)
+      .map((p) => ({
+        "@type": "BlogPosting",
+        headline: p.title,
+        url: `${hubUrl}/${p.slug}`,
+        ...(p.publishedAt ? { datePublished: new Date(p.publishedAt).toISOString().split("T")[0] } : {}),
+      })),
   };
 }

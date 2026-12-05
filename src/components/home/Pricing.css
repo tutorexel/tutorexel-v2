@@ -8,7 +8,7 @@
 .pricing__bg {
   position: absolute;
   inset: 0;
-  background: url('/images/pricing/bg-image.png') no-repeat center center;
+  background: url('/images/pricing/bg-image.webp') no-repeat center center;
   background-size: cover;
   opacity: 0.5;
   pointer-events: none;
