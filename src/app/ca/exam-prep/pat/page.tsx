@@ -492,7 +492,7 @@ export default function CaAlbertaPatPage() {
             </div>
             <div className="qcard">
               <span className="q-tag">Try a sample question</span>
-              <p className="q-text">Solve for x: 4x âˆ’ 5 = 19</p>
+              <p className="q-text">Solve for x: 4x − 5 = 19</p>
               <div className="qopts">
                 <button className="qopt" data-ok="0">
                   <span className="qk">A</span>4

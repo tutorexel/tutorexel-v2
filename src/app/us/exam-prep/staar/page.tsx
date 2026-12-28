@@ -421,7 +421,7 @@ export default function UsStaarPage() {
             </div>
             <div className="qcard">
               <span className="q-tag">Try a sample question</span>
-              <p className="q-text">What is 8 Ã— 7?</p>
+              <p className="q-text">What is 8 × 7?</p>
               <div className="qopts">
                 <button className="qopt" data-ok="0">
                   <span className="qk">A</span>54

@@ -950,7 +950,7 @@ export default function NzAucklandCityPage() {
                 <span className="cp-txt">
                   <b>Wellington</b>
                   <span>
-                    Wellington Â· <span data-tz="Pacific/Auckland">--:--</span>
+                    Wellington · <span data-tz="Pacific/Auckland">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -987,7 +987,7 @@ export default function NzAucklandCityPage() {
                 <span className="cp-txt">
                   <b>Christchurch</b>
                   <span>
-                    Canterbury Â· <span data-tz="Pacific/Auckland">--:--</span>
+                    Canterbury · <span data-tz="Pacific/Auckland">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1024,7 +1024,7 @@ export default function NzAucklandCityPage() {
                 <span className="cp-txt">
                   <b>Hamilton</b>
                   <span>
-                    Waikato Â· <span data-tz="Pacific/Auckland">--:--</span>
+                    Waikato · <span data-tz="Pacific/Auckland">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1061,7 +1061,7 @@ export default function NzAucklandCityPage() {
                 <span className="cp-txt">
                   <b>Tauranga</b>
                   <span>
-                    Bay of Plenty Â· <span data-tz="Pacific/Auckland">--:--</span>
+                    Bay of Plenty · <span data-tz="Pacific/Auckland">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1098,7 +1098,7 @@ export default function NzAucklandCityPage() {
                 <span className="cp-txt">
                   <b>Dunedin</b>
                   <span>
-                    Otago Â· <span data-tz="Pacific/Auckland">--:--</span>
+                    Otago · <span data-tz="Pacific/Auckland">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">

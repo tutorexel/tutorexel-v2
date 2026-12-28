@@ -420,7 +420,7 @@ export default function UsStateTestsPage() {
             </div>
             <div className="qcard">
               <span className="q-tag">Try a sample question</span>
-              <p className="q-text">What is 5 Ã— 12?</p>
+              <p className="q-text">What is 5 × 12?</p>
               <div className="qopts">
                 <button className="qopt" data-ok="0">
                   <span className="qk">A</span>50

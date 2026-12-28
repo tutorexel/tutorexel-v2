@@ -694,7 +694,7 @@ export default function OcTestPreparationPage() {
             </div>
             <div className="qcard">
               <span className="q-tag">Try a sample question</span>
-              <p className="q-text">What is 6 Ã— 7?</p>
+              <p className="q-text">What is 6 × 7?</p>
               <div className="qopts">
                 <button className="qopt" data-ok="0">
                   <span className="qk">A</span>36

@@ -249,7 +249,7 @@ export default function CaOttawaCityPage() {
             <div>
               <h2 id="sH">Subjects for Ottawa students</h2>
               <p className="muted">
-                Every lesson follows the Ontario curriculum, pitched at your childâ€™s level.
+                Every lesson follows the Ontario curriculum, pitched at your child’s level.
               </p>
             </div>
           </div>
@@ -656,7 +656,7 @@ export default function CaOttawaCityPage() {
                 <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"></path>
                 <circle cx="12" cy="9.5" r="2.5"></circle>
               </svg>
-              OrlÃ©ans
+              Orléans
             </span>
             <span className="area-chip">
               <svg
@@ -908,7 +908,7 @@ export default function CaOttawaCityPage() {
                 <span className="cp-txt">
                   <b>Toronto</b>
                   <span>
-                    ON Â· <span data-tz="America/Toronto">--:--</span>
+                    ON · <span data-tz="America/Toronto">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -945,7 +945,7 @@ export default function CaOttawaCityPage() {
                 <span className="cp-txt">
                   <b>Mississauga</b>
                   <span>
-                    ON Â· <span data-tz="America/Toronto">--:--</span>
+                    ON · <span data-tz="America/Toronto">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -982,7 +982,7 @@ export default function CaOttawaCityPage() {
                 <span className="cp-txt">
                   <b>Vancouver</b>
                   <span>
-                    BC Â· <span data-tz="America/Vancouver">--:--</span>
+                    BC · <span data-tz="America/Vancouver">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1019,7 +1019,7 @@ export default function CaOttawaCityPage() {
                 <span className="cp-txt">
                   <b>Calgary</b>
                   <span>
-                    AB Â· <span data-tz="America/Edmonton">--:--</span>
+                    AB · <span data-tz="America/Edmonton">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1056,7 +1056,7 @@ export default function CaOttawaCityPage() {
                 <span className="cp-txt">
                   <b>Edmonton</b>
                   <span>
-                    AB Â· <span data-tz="America/Edmonton">--:--</span>
+                    AB · <span data-tz="America/Edmonton">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">

@@ -805,7 +805,7 @@ export default function NzTaurangaCityPage() {
                 <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"></path>
                 <circle cx="12" cy="9.5" r="2.5"></circle>
               </svg>
-              ÅŒmokoroa
+              Ōmokoroa
             </span>
             <span className="area-chip">
               <svg
@@ -949,7 +949,7 @@ export default function NzTaurangaCityPage() {
                 <span className="cp-txt">
                   <b>Auckland</b>
                   <span>
-                    Auckland Â· <span data-tz="Pacific/Auckland">--:--</span>
+                    Auckland · <span data-tz="Pacific/Auckland">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -986,7 +986,7 @@ export default function NzTaurangaCityPage() {
                 <span className="cp-txt">
                   <b>Wellington</b>
                   <span>
-                    Wellington Â· <span data-tz="Pacific/Auckland">--:--</span>
+                    Wellington · <span data-tz="Pacific/Auckland">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1023,7 +1023,7 @@ export default function NzTaurangaCityPage() {
                 <span className="cp-txt">
                   <b>Christchurch</b>
                   <span>
-                    Canterbury Â· <span data-tz="Pacific/Auckland">--:--</span>
+                    Canterbury · <span data-tz="Pacific/Auckland">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1060,7 +1060,7 @@ export default function NzTaurangaCityPage() {
                 <span className="cp-txt">
                   <b>Hamilton</b>
                   <span>
-                    Waikato Â· <span data-tz="Pacific/Auckland">--:--</span>
+                    Waikato · <span data-tz="Pacific/Auckland">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1097,7 +1097,7 @@ export default function NzTaurangaCityPage() {
                 <span className="cp-txt">
                   <b>Dunedin</b>
                   <span>
-                    Otago Â· <span data-tz="Pacific/Auckland">--:--</span>
+                    Otago · <span data-tz="Pacific/Auckland">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">

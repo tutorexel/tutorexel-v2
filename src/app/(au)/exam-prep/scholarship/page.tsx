@@ -474,7 +474,7 @@ export default function ScholarshipPreparationPage() {
             </div>
             <div className="qcard">
               <span className="q-tag">Try a sample question</span>
-              <p className="q-text">What is 7 Ã— 8?</p>
+              <p className="q-text">What is 7 × 8?</p>
               <div className="qopts">
                 <button className="qopt" data-ok="0">
                   <span className="qk">A</span>48
@@ -696,7 +696,7 @@ export default function ScholarshipPreparationPage() {
             </div>
             <div className="qcard">
               <span className="q-tag">Try a sample question</span>
-              <p className="q-text">Solve for x: 5x âˆ’ 7 = 28</p>
+              <p className="q-text">Solve for x: 5x − 7 = 28</p>
               <div className="qopts">
                 <button className="qopt" data-ok="0">
                   <span className="qk">A</span>5

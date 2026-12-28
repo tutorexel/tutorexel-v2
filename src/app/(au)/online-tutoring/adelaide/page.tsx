@@ -249,7 +249,7 @@ export default function AuAdelaideCityPage() {
             <div>
               <h2 id="sH">Subjects for Adelaide students</h2>
               <p className="muted">
-                Every lesson follows the Australian Curriculum (SA), pitched at your childâ€™s level.
+                Every lesson follows the Australian Curriculum (SA), pitched at your child’s level.
               </p>
             </div>
           </div>
@@ -911,7 +911,7 @@ export default function AuAdelaideCityPage() {
                 <span className="cp-txt">
                   <b>Sydney</b>
                   <span>
-                    NSW Â· <span data-tz="Australia/Sydney">--:--</span>
+                    NSW · <span data-tz="Australia/Sydney">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -948,7 +948,7 @@ export default function AuAdelaideCityPage() {
                 <span className="cp-txt">
                   <b>Melbourne</b>
                   <span>
-                    VIC Â· <span data-tz="Australia/Melbourne">--:--</span>
+                    VIC · <span data-tz="Australia/Melbourne">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -985,7 +985,7 @@ export default function AuAdelaideCityPage() {
                 <span className="cp-txt">
                   <b>Brisbane</b>
                   <span>
-                    QLD Â· <span data-tz="Australia/Brisbane">--:--</span>
+                    QLD · <span data-tz="Australia/Brisbane">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1022,7 +1022,7 @@ export default function AuAdelaideCityPage() {
                 <span className="cp-txt">
                   <b>Perth</b>
                   <span>
-                    WA Â· <span data-tz="Australia/Perth">--:--</span>
+                    WA · <span data-tz="Australia/Perth">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">

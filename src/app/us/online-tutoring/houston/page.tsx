@@ -943,7 +943,7 @@ export default function UsHoustonCityPage() {
                 <span className="cp-txt">
                   <b>New York</b>
                   <span>
-                    NY Â· <span data-tz="America/New_York">--:--</span>
+                    NY · <span data-tz="America/New_York">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -980,7 +980,7 @@ export default function UsHoustonCityPage() {
                 <span className="cp-txt">
                   <b>Los Angeles</b>
                   <span>
-                    CA Â· <span data-tz="America/Los_Angeles">--:--</span>
+                    CA · <span data-tz="America/Los_Angeles">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1017,7 +1017,7 @@ export default function UsHoustonCityPage() {
                 <span className="cp-txt">
                   <b>San Diego</b>
                   <span>
-                    CA Â· <span data-tz="America/Los_Angeles">--:--</span>
+                    CA · <span data-tz="America/Los_Angeles">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1054,7 +1054,7 @@ export default function UsHoustonCityPage() {
                 <span className="cp-txt">
                   <b>San Jose</b>
                   <span>
-                    CA Â· <span data-tz="America/Los_Angeles">--:--</span>
+                    CA · <span data-tz="America/Los_Angeles">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1091,7 +1091,7 @@ export default function UsHoustonCityPage() {
                 <span className="cp-txt">
                   <b>Chicago</b>
                   <span>
-                    IL Â· <span data-tz="America/Chicago">--:--</span>
+                    IL · <span data-tz="America/Chicago">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1128,7 +1128,7 @@ export default function UsHoustonCityPage() {
                 <span className="cp-txt">
                   <b>Dallas</b>
                   <span>
-                    TX Â· <span data-tz="America/Chicago">--:--</span>
+                    TX · <span data-tz="America/Chicago">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1165,7 +1165,7 @@ export default function UsHoustonCityPage() {
                 <span className="cp-txt">
                   <b>Miami</b>
                   <span>
-                    FL Â· <span data-tz="America/New_York">--:--</span>
+                    FL · <span data-tz="America/New_York">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">

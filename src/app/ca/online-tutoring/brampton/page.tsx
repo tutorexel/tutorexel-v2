@@ -780,7 +780,7 @@ export default function CaBramptonCityPage() {
                 <span className="cp-txt">
                   <b>Toronto</b>
                   <span>
-                    ON Â· <span data-tz="America/Toronto">--:--</span>
+                    ON · <span data-tz="America/Toronto">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -817,7 +817,7 @@ export default function CaBramptonCityPage() {
                 <span className="cp-txt">
                   <b>Vancouver</b>
                   <span>
-                    BC Â· <span data-tz="America/Vancouver">--:--</span>
+                    BC · <span data-tz="America/Vancouver">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -854,7 +854,7 @@ export default function CaBramptonCityPage() {
                 <span className="cp-txt">
                   <b>Calgary</b>
                   <span>
-                    AB Â· <span data-tz="America/Edmonton">--:--</span>
+                    AB · <span data-tz="America/Edmonton">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -891,7 +891,7 @@ export default function CaBramptonCityPage() {
                 <span className="cp-txt">
                   <b>Edmonton</b>
                   <span>
-                    AB Â· <span data-tz="America/Edmonton">--:--</span>
+                    AB · <span data-tz="America/Edmonton">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -928,7 +928,7 @@ export default function CaBramptonCityPage() {
                 <span className="cp-txt">
                   <b>Ottawa</b>
                   <span>
-                    ON Â· <span data-tz="America/Toronto">--:--</span>
+                    ON · <span data-tz="America/Toronto">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -965,7 +965,7 @@ export default function CaBramptonCityPage() {
                 <span className="cp-txt">
                   <b>Mississauga</b>
                   <span>
-                    ON Â· <span data-tz="America/Toronto">--:--</span>
+                    ON · <span data-tz="America/Toronto">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">

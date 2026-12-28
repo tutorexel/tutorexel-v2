@@ -420,7 +420,7 @@ export default function NzPatPage() {
             </div>
             <div className="qcard">
               <span className="q-tag">Try a sample question</span>
-              <p className="q-text">What is 8 Ã— 6?</p>
+              <p className="q-text">What is 8 × 6?</p>
               <div className="qopts">
                 <button className="qopt" data-ok="0">
                   <span className="qk">A</span>42

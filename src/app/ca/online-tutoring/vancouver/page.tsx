@@ -249,7 +249,7 @@ export default function CaVancouverCityPage() {
             <div>
               <h2 id="sH">Subjects for Vancouver students</h2>
               <p className="muted">
-                Every lesson follows the BC curriculum, pitched at your childâ€™s level.
+                Every lesson follows the BC curriculum, pitched at your child’s level.
               </p>
             </div>
           </div>
@@ -854,7 +854,7 @@ export default function CaVancouverCityPage() {
                 <span className="cp-txt">
                   <b>Toronto</b>
                   <span>
-                    ON Â· <span data-tz="America/Toronto">--:--</span>
+                    ON · <span data-tz="America/Toronto">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -891,7 +891,7 @@ export default function CaVancouverCityPage() {
                 <span className="cp-txt">
                   <b>Ottawa</b>
                   <span>
-                    ON Â· <span data-tz="America/Toronto">--:--</span>
+                    ON · <span data-tz="America/Toronto">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -928,7 +928,7 @@ export default function CaVancouverCityPage() {
                 <span className="cp-txt">
                   <b>Mississauga</b>
                   <span>
-                    ON Â· <span data-tz="America/Toronto">--:--</span>
+                    ON · <span data-tz="America/Toronto">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -965,7 +965,7 @@ export default function CaVancouverCityPage() {
                 <span className="cp-txt">
                   <b>Calgary</b>
                   <span>
-                    AB Â· <span data-tz="America/Edmonton">--:--</span>
+                    AB · <span data-tz="America/Edmonton">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">
@@ -1002,7 +1002,7 @@ export default function CaVancouverCityPage() {
                 <span className="cp-txt">
                   <b>Edmonton</b>
                   <span>
-                    AB Â· <span data-tz="America/Edmonton">--:--</span>
+                    AB · <span data-tz="America/Edmonton">--:--</span>
                   </span>
                 </span>
                 <span className="cp-go">

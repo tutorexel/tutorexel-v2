@@ -419,7 +419,7 @@ export default function NzEAsttlePage() {
             </div>
             <div className="qcard">
               <span className="q-tag">Try a sample question</span>
-              <p className="q-text">What is 9 Ã— 7?</p>
+              <p className="q-text">What is 9 × 7?</p>
               <div className="qopts">
                 <button className="qopt" data-ok="0">
                   <span className="qk">A</span>56
