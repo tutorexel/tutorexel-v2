@@ -1311,3 +1311,8 @@ from{transform:translateY(0)}to{transform:translateY(calc(-50% - 10px))}
 .v2-page .tx-growth text{font:600 14px var(--font-poppins,Poppins),sans-serif;fill:#232323}
 .nx-fields .nx-sent a{color:inherit;text-decoration:underline}
 .nx-ts:empty{display:none}
+
+/* Readable text colours: at least 4.5:1 contrast on the white and cream backgrounds. */
+.v2-page .xp .see-all,.v2-page .xp .nx-go,.v2-page .xp .exam-go,.v2-page .xp .q-tag,.v2-page .xp .dom-how b,.v2-page .xp .nx-rp-note b,.v2-page .xp .nx-table thead .nx-us,.v2-page .xp .muted b[data-tz],.v2-page .xp .nx-ls-hand{color:#C2410C!important}
+.v2-page .xp .nx-table td:nth-child(2)::before{color:#C2410C!important}
+.v2-page .xp .btn-wa,.v2-page .xp .nx-faqx .btn-wa{background:#15803D;color:#fff}
