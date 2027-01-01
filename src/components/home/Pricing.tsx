@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import RegionLink from '@/components/shared/RegionLink';
+import GroupPriceNote from '@/components/shared/GroupPriceNote';
 import { getPublicRegions, type RegionCode } from '@/data/regions';
 import { AU_HOME_COPY } from '@/data/copy/au-home';
 import { CA_HOME_COPY } from '@/data/copy/ca-home';
@@ -262,6 +263,8 @@ export default function Pricing({ region = 'au' }: PricingProps = {}) {
                   </div>
                 </div>
 
+                <GroupPriceNote planId={plan.id} region={currentRegion} />
+
                 <div className="pricing-card__features">
                   {plan.features.map((feature) => (
                     <div className="pricing-card__feature" key={feature}>
@@ -332,6 +335,8 @@ export default function Pricing({ region = 'au' }: PricingProps = {}) {
                     <span className="period">{plan.period}</span>
                   </div>
                 </div>
+
+                <GroupPriceNote planId={plan.id} region={currentRegion} />
 
                 <div className="pricing-card__features">
                   {plan.features.map((feature) => (
@@ -404,6 +409,8 @@ export default function Pricing({ region = 'au' }: PricingProps = {}) {
                   </div>
                 </div>
 
+                <GroupPriceNote planId={plan.id} region={currentRegion} />
+
                 <div className="pricing-card__features">
                   {plan.features.map((feature) => (
                     <div className="pricing-card__feature" key={feature}>
@@ -475,6 +482,8 @@ export default function Pricing({ region = 'au' }: PricingProps = {}) {
                   </div>
                 </div>
 
+                <GroupPriceNote planId={plan.id} region={currentRegion} />
+
                 <div className="pricing-card__features">
                   {plan.features.map((feature) => (
                     <div className="pricing-card__feature" key={feature}>
@@ -544,6 +553,8 @@ export default function Pricing({ region = 'au' }: PricingProps = {}) {
                   <span className="period">{selectedCountry.currency}/{plan.period}</span>
                 </div>
               </div>
+
+              <GroupPriceNote planId={plan.id} region={currentRegion} />
 
               <div className="pricing-card__features">
                 {plan.features.map((feature) => (

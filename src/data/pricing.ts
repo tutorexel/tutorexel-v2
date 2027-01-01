@@ -48,6 +48,16 @@ export interface RegionPricingData {
   };
 }
 
+/**
+ * Monthly small group prices (up to 4 students), in each region's own currency.
+ * Same amounts in AU, NZ, CA and US. India has its own plans.
+ */
+export const GROUP_PRICING = {
+  oneSubject: 39,
+  twoSubjects: 69,
+  threeSubjects: 99,
+} as const;
+
 export const AU_PRICING_DATA: RegionPricingData = {
   region: "au",
   currency: "AUD",

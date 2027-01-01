@@ -4,12 +4,13 @@ import { useState, useRef, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Image from "next/image";
 import RegionLink from "@/components/shared/RegionLink";
+import GroupPriceNote from "@/components/shared/GroupPriceNote";
 import CTA from "@/components/home/CTA";
 import JsonLd from "@/components/seo/JsonLd";
 import { createFaqSchema } from "@/utils/schema";
 import CountryTabs, { getCountries, type Country } from "@/components/shared/CountryTabs";
 import { REGIONS_CONFIG, type RegionCode } from "@/data/regions";
-import { PRICING_DATA, getRegionalPricing, US_PRICING_DATA, AU_PRICING_DATA, NZ_PRICING_DATA, CA_PRICING_DATA, IN_PRICING_DATA } from "@/data/pricing";
+import { GROUP_PRICING, PRICING_DATA, getRegionalPricing, US_PRICING_DATA, AU_PRICING_DATA, NZ_PRICING_DATA, CA_PRICING_DATA, IN_PRICING_DATA } from "@/data/pricing";
 import { AU_PRICING_COPY } from "@/data/copy/au-pricing";
 import { US_PRICING_COPY } from "@/data/copy/us-pricing";
 import { CA_PRICING_COPY } from "@/data/copy/ca-pricing";
@@ -716,6 +717,8 @@ function PricingContent({ region }: { region: RegionCode }) {
                       </div>
                     </div>
 
+                    <GroupPriceNote planId={plan.id} region={region} />
+
                     <div className="pricing-card__features">
                       {plan.features.map((feature) => (
                         <div className="pricing-card__feature" key={feature}>
@@ -765,6 +768,8 @@ function PricingContent({ region }: { region: RegionCode }) {
                         <span className="period">{isAu ? `AUD ${plan.period}` : isUs ? `USD ${plan.period}` : isNz ? `NZD ${plan.period}` : `${selectedCountry.currency}/${plan.period}`}</span>
                       </div>
                     </div>
+
+                    <GroupPriceNote planId={plan.id} region={region} />
 
                     <div className="pricing-card__features">
                       {plan.features.map((feature) => (
@@ -859,15 +864,15 @@ function PricingContent({ region }: { region: RegionCode }) {
                     </p>
                     <div className="pricing-subcard__prices">
                       <div className="pricing-subcard__price-row">
-                        <span className="pricing-subcard__amount">$39</span>
+                        <span className="pricing-subcard__amount">${GROUP_PRICING.oneSubject}</span>
                         <span className="pricing-subcard__detail">{selectedCountry.currency}/month - 1 Subject</span>
                       </div>
                       <div className="pricing-subcard__price-row">
-                        <span className="pricing-subcard__amount">$69</span>
+                        <span className="pricing-subcard__amount">${GROUP_PRICING.twoSubjects}</span>
                         <span className="pricing-subcard__detail">{selectedCountry.currency}/month - 2 Subjects</span>
                       </div>
                       <div className="pricing-subcard__price-row">
-                        <span className="pricing-subcard__amount">$99</span>
+                        <span className="pricing-subcard__amount">${GROUP_PRICING.threeSubjects}</span>
                         <span className="pricing-subcard__detail">{selectedCountry.currency}/month - 3 Subjects</span>
                       </div>
                       <p className="pricing-subcard__note">4 sessions per month per subject</p>

@@ -75,6 +75,7 @@ function EnrollUrlParams({
   onParams: (params: {
     offering: string;
     type: string;
+    subjects: string;
     activity: string;
     currency: string;
     coupon: string;
@@ -85,6 +86,7 @@ function EnrollUrlParams({
     onParams({
       offering: searchParams.get("offering") || "",
       type: searchParams.get("type") || "",
+      subjects: searchParams.get("subjects") || "",
       activity: searchParams.get("activity") || "",
       currency: (searchParams.get("currency") || "").toUpperCase(),
       coupon: (searchParams.get("coupon") || "").trim().toUpperCase(),
@@ -182,6 +184,7 @@ function EnrollForm({ region }: { region?: RegionCode }) {
     (params: {
       offering: string;
       type: string;
+      subjects: string;
       activity: string;
       currency: string;
       coupon: string;
@@ -204,7 +207,12 @@ function EnrollForm({ region }: { region?: RegionCode }) {
           offering: params.offering || prev.offering,
           classType: params.type || prev.classType,
           subjects: shouldPreSelect
-            ? { Mathematics: true, English: !isIndia, Science: false }
+            ? {
+                Mathematics: true,
+                // ?subjects=1 or ?subjects=3 opens on the price the visitor tapped
+                English: !isIndia && params.subjects !== "1",
+                Science: !isIndia && params.subjects === "3",
+              }
             : prev.subjects,
           activities: {
             piano: params.activity === "piano" || params.activity === "both",
