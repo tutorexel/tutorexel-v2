@@ -428,7 +428,7 @@ export default function Footer() {
             </address>
           )}
           <p className="footer__copyright">
-            &copy; {new Date().getFullYear()} TutorExel. All rights reserved.{" "}
+            &copy; {process.env.BUILD_YEAR} TutorExel. All rights reserved.{" "}
             <span className="footer__sitemap-wrap">
               <span className="footer__copyright-separator" aria-hidden="true">|</span>
               <a

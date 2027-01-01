@@ -3,6 +3,10 @@ import path from "path";
 
 const nextConfig: NextConfig = {
   devIndicators: false,
+  env: {
+    // Inlined into server and client code, so the footer year always matches the prerendered HTML.
+    BUILD_YEAR: String(new Date().getFullYear()),
+  },
   poweredByHeader: false,
   skipTrailingSlashRedirect: true,
   turbopack: {
