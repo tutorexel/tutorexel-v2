@@ -395,6 +395,8 @@ img.phone-icon {
     width: 100%;
     box-sizing: border-box;
     flex-direction: column;
+    /* Start at the top: centring a scrolling column puts its first items out of reach */
+    justify-content: flex-start;
     background: #FFFFFF;
     padding: 24px;
     gap: 20px;

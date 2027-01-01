@@ -1,0 +1,25 @@
+.group-price-note {
+  display: block;
+  margin: 0 0 20px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #fff5f1;
+  color: #222222;
+  font-size: 14px;
+  line-height: 1.45;
+  text-align: center;
+  text-decoration: none;
+}
+
+.group-price-note strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.group-price-note:hover,
+.group-price-note:focus-visible {
+  background: #ffe6dc;
+}

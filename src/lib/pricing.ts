@@ -4,7 +4,7 @@
  * server can re-derive totals instead of trusting client input.
  */
 
-import { getRegionalPricing } from "@/data/pricing";
+import { GROUP_PRICING, getRegionalPricing } from "@/data/pricing";
 
 export type Offering = "live-online-coaching" | "co-curricular" | "premium-plan" | "";
 export type ClassType = "one-to-one" | "group" | "";
@@ -73,8 +73,12 @@ export function computePricing(input: PricingInput, regionCode?: string): Pricin
       return { total: price, period: "/month" };
     }
     if (classType === "group") {
-      // Group pricing: $39/1 subject, $69/2 subjects, $99/3 subjects
-      const price = subjectCount === 3 ? 99 : subjectCount === 2 ? 69 : 39;
+      const price =
+        subjectCount === 3
+          ? GROUP_PRICING.threeSubjects
+          : subjectCount === 2
+            ? GROUP_PRICING.twoSubjects
+            : GROUP_PRICING.oneSubject;
       return { total: price, period: "/month" };
     }
     return { total: null, period: "/month" };
